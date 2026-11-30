@@ -3,6 +3,29 @@
 From Google Search Console exports sent by Dr. Lochab. Use this when choosing the weekly new answer page, wording titles and
 writing common questions. Add a dated section for each new export; keep older ones for comparison.
 
+## 7 Oct to 28 Nov 2026 (export of 30 Nov, web search)
+**Totals:** 38 clicks, 4,339 impressions, average position 17.1. By fortnight: 1,016 impressions (19–31 Oct), 1,402 (1–14 Nov) and 1,784 (15–28 Nov),
+with 7, 8 and 14 clicks and average positions 20.7, 18.9 and 14.1. Daily impressions reached 200 on 28 Nov. India: 3,352 impressions (77%).
+Phones average position 8.4, desktop 42.6. For comparison, the Arcura Google listing had 115 views in the 30 days to 26 Nov, so search is where most people first meet the site.
+
+### What this says
+1. **Growth is real but clicks lag.** Impressions rose fortnight on fortnight and position improved from 20.7 to 14.1, but only 14 clicks in the last fortnight.
+2. **Home page:** 19 clicks (383 impressions, position 6.3). His name, "dr kshitij lochab", averages position 3.6, not 1.
+3. **Hindi and Hinglish carry the inner pages.** Hindi pages bring about 15 of the 20 clicks to inner pages. Best inner page: `/hi/answers/tb-medicines-and-liver/`, 9 clicks (560 impressions, position 6.4).
+4. **Biggest cluster is still the jaundice diet, asked in Hinglish** ("piliya me poha kha sakte hai": 182 queries, 357 impressions, 0 clicks). `/hi/answers/diet-in-jaundice/` has 750 impressions at position 21 (up from 34), the English page 194 at position 8, both 0 clicks. The pages already answer food by food (13 Nov), so the gap is reaching page 1, not the wording.
+5. **Other clusters:** hiccups with burping (275 impressions, position 22); worms in the stomach (86); pancreatitis diet chart (106, position 8.5) and gallstone diet chart (71, position 11), 0 clicks.
+6. **Liver abscess and Hindi SGPT searches rank far down:** "what is liver abscess" and "liver abscess recovery time" at positions 48–83; "sgpt kitna hona chahiye" at 76–94.
+7. **Local intent is weak on the site:** 13 "in Gurgaon" or "near me" queries, 34 impressions, 0 clicks, positions 18–82. `/gastroenterologist-in-gurgaon/`: 55 impressions, position 10.6, 0 clicks. These improve mainly through the Google listing, reviews and directory profiles linking to the site.
+8. **Medicine brand searches** ("coloprep uses in hindi", "providac capsule uses in hindi") still bring a few impressions. No page names a brand (checked 30 Nov); do not add brand pages (NMC).
+
+### Done from this export (30 Nov 2026)
+- Liver abscess (EN + HI): headings are now the questions people type ("What is a liver abscess?", "What are the symptoms…?", "How is it diagnosed and treated?", "Liver abscess recovery time: how long does it take?"); a new "What is a liver abscess?" section and a recovery-time section; the duplicate healing-time common question replaced with "When can I go back to work?"; description names recovery time.
+- High SGPT/SGOT (EN + HI): new first section "What is a normal SGPT level?" / "SGPT कितना होना चाहिए? नॉर्मल रेंज", with the healthy limits from the ACG 2017 guideline (about 33 U/L in men, 25 U/L in women) and the advice to compare with the range on the report.
+- Typhoid (EN + HI): new section "How does typhoid spread?" (typhoid kaise hota hai); symptoms heading is now "What are the symptoms of typhoid?".
+- Worms (EN + HI): symptoms heading is now a question; "Tests and treatment" split into "How are worms found?" and "When is deworming needed, and who should prescribe it?" (no doses or brands).
+- Hinglish "also searched as" lines added for these four pages.
+- Experiment: compare position and clicks for these four pages after 4 weeks (late December export).
+
 ## 14 Oct to 10 Nov 2026 (28 days, web search)
 **Totals:** 21 clicks, 2,166 impressions, about 1% click rate. Impressions per week: 155, 604, 611, 796 (rising).
 India: 20 clicks, 1,661 impressions. Phones: 17 clicks, 1,530 impressions, average position 9. 139 of the 218 pages were shown at least once.
