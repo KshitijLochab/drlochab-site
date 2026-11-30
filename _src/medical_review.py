@@ -51,6 +51,8 @@ CHANGED = {"/answers/burping-and-hiccups/": "2026-10-31", "/diet-charts/pancreat
            "/answers/typhoid-fever/": "2026-11-14",
            # 21 Nov 2026: food-by-food answers on the fatty liver page; "normal liver tests" question on the SGPT page
            "/answers/is-fatty-liver-reversible/": "2026-11-21", "/answers/high-sgpt-sgot-liver-function-test/": "2026-11-21",
+           # 28 Nov 2026: "Who should be tested for H. pylori?" question
+           "/conditions/h-pylori-gastritis-ulcer/": "2026-11-28",
            # 30 Nov 2026 (from Search Console): question headings and new sections on these four pages
            **{f"/answers/{s_}/": "2026-11-30" for s_ in ("liver-abscess", "high-sgpt-sgot-liver-function-test", "typhoid-fever", "worms-in-stomach")}}
 DEEP_DATE = "2026-10-31"
