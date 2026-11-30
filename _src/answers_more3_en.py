@@ -106,7 +106,7 @@ MORE = [
    ("Hiccups", ["Most hiccups follow a big meal, fizzy drinks, alcohol, spicy food or excitement, and stop within minutes. Holding your breath briefly, sipping cold water slowly or swallowing a spoon of sugar may help. Hiccups that keep returning can be linked to reflux or some medicines."]),
    ("See a doctor if", ["- Hiccups last more than 48 hours, or keep you from eating or sleeping","- Burping comes with weight loss, vomiting, difficulty swallowing or black stools","- New burping or indigestion starts after age 45 to 50"]),
   ]),
- dict(slug="weight-loss-injections-and-gut", q="Weight-loss injections (semaglutide, tirzepatide): what do they do to the gut?", seo="Weight-loss injections and the gut: side effects", cond=3,
+ dict(slug="weight-loss-injections-and-gut", q="Weight-loss injections (semaglutide, tirzepatide): stomach side effects and how to manage them", seo="Weight-loss injections and the gut: side effects", cond=3,
   desc="Weight-loss and diabetes injections such as semaglutide and tirzepatide: nausea, constipation, gallstones and pancreatitis risk, eating tips, and safety before endoscopy. Dr. Kshitij Lochab, Gurugram.",
   short="Medicines such as semaglutide and tirzepatide (GLP-1 medicines) slow stomach emptying and reduce appetite. They help weight, diabetes and fatty liver, but often cause nausea, fullness, constipation or loose motions, especially when the dose goes up. Rarely, they can trigger gallstones or pancreatitis. Use them only under a doctor's care.",
   sections=[
@@ -114,7 +114,8 @@ MORE = [
      "These are usually mild and settle over a few weeks. They are worse when the dose is increased too quickly."]),
    ("Less common but important", ["- Gallstones and gallbladder pain, partly from rapid weight loss","- Pancreatitis: severe upper belly pain spreading to the back, with vomiting; stop the medicine and get emergency care","- Dehydration from vomiting or loose motions, which can affect the kidneys","- Muscle loss if protein intake is too low"]),
    ("Before an endoscopy or surgery", ["Because these medicines slow stomach emptying, food can stay in the stomach longer than usual. Always tell your doctor and anaesthetist that you take them. You may be asked to take only liquids the day before, or to adjust the timing of the injection."]),
-   ("Using them safely", ["- Only on a doctor's prescription, never from gyms or unverified online sellers","- Keep follow-up visits to check weight, sugar, liver and side effects","- They work best with diet and exercise changes, which help keep the weight off if the medicine is stopped","- They are not suitable for everyone, including pregnant women and people with certain thyroid tumours or past pancreatitis; your doctor will check"]),
+   ("When to call your doctor", ["- You cannot keep fluids down for a day, or pass very little urine","- Severe upper belly pain that spreads to the back, with vomiting: stop the medicine and get emergency care, as this can be pancreatitis","- Pain under the right ribs after meals, fever, or yellow eyes, which can mean gallstones or a gallbladder infection","- No stool or wind for several days with a swollen, painful belly","- Black stools or vomiting blood",
+     "Who should take these medicines, who should not, and what happens when they are stopped are covered on this site's page on GLP-1 medicines."]),
   ]),
  dict(slug="diabetes-and-digestive-system", q="How does diabetes affect the stomach, liver and pancreas?", cond=3,
   desc="Diabetes and the gut: fatty liver and liver scarring, slow stomach emptying (gastroparesis), constipation and diarrhoea, pancreatitis, and new diabetes as a warning sign. Dr. Kshitij Lochab, Gurugram.",

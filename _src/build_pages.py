@@ -27,6 +27,12 @@ PHONE, WA = "+91 96671 04882", "https://wa.me/919667104882"
 ANSWER_IL = {"capsule-endoscopy": "capsule"}  # answer pages that show a home-page procedure drawing
 # answer pages that are really diet questions -> their full diet chart (linked both ways)
 ANSWER_DIET = {"diet-in-jaundice": "jaundice-hepatitis", "is-fatty-liver-reversible": "fatty-liver"}
+# 30 Nov 2026: companion answer pages that cover two sides of one topic. Each shows a link to the other under its
+# short answer and lists it first in "Read next". slug -> (other slug, English label, Hindi label)
+ANSWER_SEE = {
+ "weight-loss-injections-and-gut": ("glp-1-medicines-who-should-take-them", "Who should take these medicines, and who should not", "ये दवाएँ किसे लेनी चाहिए, और किसे नहीं"),
+ "glp-1-medicines-who-should-take-them": ("weight-loss-injections-and-gut", "Stomach side effects and how to manage them", "पेट के साइड इफ़ेक्ट और उनसे कैसे निपटें"),
+}
 WA_CHANNEL = ""
 # 12 Nov 2026: privacy-friendly visit counter (GoatCounter), asked for by Dr. Lochab so he can tell "nobody visits" from
 # "people visit but do not book". Put the site code here (for https://drlochab.goatcounter.com the code is "drlochab");
@@ -603,6 +609,13 @@ def build():
                 secs.append(faq_html(lang, X["faqs"]))
             if detailed: secs.append(detailed)
             rel = []
+            see = ""
+            if base["slug"] in ANSWER_SEE:
+                o_slug, o_en, o_hi = ANSWER_SEE[base["slug"]]
+                o_q = next(x["q"] for b_, x in zip(seo_en.ANSWERS, S.ANSWERS) if b_["slug"] == o_slug)
+                see = (f'<p class="dc-link"><a class="btn btn-ghost btn-sm" href="{url(lang, "answers", o_slug)}">'
+                       f'{e(o_en if lang == "en" else o_hi)} <span aria-hidden="true">→</span></a></p>')
+                rel.append((url(lang, "answers", o_slug), o_q))
             if base.get("cond") is not None:
                 rel.append((url(lang, "conditions", seo_en.CONDS[base["cond"]]["slug"]), d["CONDITIONS"][base["cond"]]["n"]))
             if base.get("proc") is not None:
@@ -614,7 +627,7 @@ def build():
                 import diet_text_en, diet_text_hi
                 secs.append(f'<p class="dc-link"><a class="btn btn-ghost btn-sm" href="{url(lang, "diet-charts", ANSWER_DIET[base["slug"]])}">{(diet_text_en if lang == "en" else diet_text_hi).UI["cond_link"]} →</a></p>')
             fig = f'<figure class="fig">{d["IL"][ANSWER_IL[base["slug"]]]}</figure>' if base["slug"] in ANSWER_IL else ""
-            body = (fig + f'<div class="short" id="summary"><p class="lbl">{t["short"]}</p><p>{e(a["short"])}</p></div>' + "".join(secs)
+            body = (fig + f'<div class="short" id="summary"><p class="lbl">{t["short"]}</p><p>{e(a["short"])}</p></div>' + see + "".join(secs)
                     + f'<section><h2>{t["read"]}</h2>{links(rel + others)}</section>')
             ld = ld_page(lang, path, a["q"], a["desc"], "MedicalProcedure" if base.get("cond") is None and base.get("proc") is not None else "MedicalCondition",
                          rel[0][1] if rel else a["q"], [[a["q"], a["short"]]] + xfaqs, t["answers"], "conditions", base.get("updated"))
