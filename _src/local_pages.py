@@ -7,7 +7,8 @@ GBP = "https://share.google/9ZndZsg6NHVxeQfYl"
 ARCURA = "https://arcuracare.com/dr-kshitij-lochab/"
 APOLLO_PROFILE = "https://www.apollohospitals.com/doctors/gastroenterologist/gurugram/dr-kshitij-lochab"   # 26 Nov 2026: his doctor profile on the Apollo Hospitals website
 INSTAGRAM, LINKEDIN = "https://www.instagram.com/drlochab/", "https://www.linkedin.com/in/drlochab/"
-SAME_AS = [GBP, INSTAGRAM, LINKEDIN, APOLLO_PROFILE, ARCURA]
+JUSTDIAL = "https://www.justdial.com/Gurgaon/Dr-Kshitij-Lochab-In-Front-Of-Cloudnine-Hospital-Gurgaon-Sector-51/011PXX11-XX11-260716174229-V1E9_BZDET"   # 30 Nov 2026: his claimed, KYC-verified Justdial listing (Arcura, Sector 51)
+SAME_AS = [GBP, INSTAGRAM, LINKEDIN, APOLLO_PROFILE, ARCURA, JUSTDIAL]
 HOURS = __import__("clinics").opening_spec("arcura")   # Arcura Clinic; the other OPDs are in location (clinics.location_ld)
 ADDRESS = {"@type": "PostalAddress", "streetAddress": "Arcura Clinic, M2K Corporate Park & Shopping Plaza, 14, Mayfield Garden, Sector 51",
            "addressLocality": "Gurugram", "addressRegion": "Haryana", "postalCode": "122003", "addressCountry": "IN"}

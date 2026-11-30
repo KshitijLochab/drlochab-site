@@ -341,7 +341,7 @@ def footer(lang, diet=True):
 
 def physician(lang):
     return {"@type": "Physician", "@id": "https://drlochab.com/#physician", "name": "Dr. Kshitij Lochab", "url": SITE + pre(lang), "medicalSpecialty": "Gastroenterologic",
-            "sameAs": ["https://share.google/9ZndZsg6NHVxeQfYl", "https://www.instagram.com/drlochab/", "https://www.linkedin.com/in/drlochab/", APOLLO_PROFILE, "https://arcuracare.com/dr-kshitij-lochab/"],
+            "sameAs": ["https://share.google/9ZndZsg6NHVxeQfYl", "https://www.instagram.com/drlochab/", "https://www.linkedin.com/in/drlochab/", APOLLO_PROFILE, "https://arcuracare.com/dr-kshitij-lochab/", "https://www.justdial.com/Gurgaon/Dr-Kshitij-Lochab-In-Front-Of-Cloudnine-Hospital-Gurgaon-Sector-51/011PXX11-XX11-260716174229-V1E9_BZDET"],
             "telephone": "+91-9667104882", "address": {"@type": "PostalAddress", "streetAddress": "Arcura Clinic, M2K Corporate Park, 14, Mayfield Garden, Sector 51",
             "addressLocality": "Gurugram", "addressRegion": "Haryana", "postalCode": "122003", "addressCountry": "IN"}}
 
@@ -352,7 +352,7 @@ def person(lang):
     return {"@type": "Person", "@id": "https://drlochab.com/#person", "name": "Dr. Kshitij Lochab", "honorificPrefix": "Dr.",
             "jobTitle": "Consultant Gastroenterologist and Therapeutic Endoscopist", "url": f"{SITE}{pre(lang)}{ABOUT_SLUG}/",
             "image": f"{SITE}/dr-lochab.jpg", "knowsLanguage": ["en", "hi"],
-            "sameAs": ["https://www.instagram.com/drlochab/", "https://www.linkedin.com/in/drlochab/", APOLLO_PROFILE, "https://arcuracare.com/dr-kshitij-lochab/"],
+            "sameAs": ["https://www.instagram.com/drlochab/", "https://www.linkedin.com/in/drlochab/", APOLLO_PROFILE, "https://arcuracare.com/dr-kshitij-lochab/", "https://www.justdial.com/Gurgaon/Dr-Kshitij-Lochab-In-Front-Of-Cloudnine-Hospital-Gurgaon-Sector-51/011PXX11-XX11-260716174229-V1E9_BZDET"],
             "affiliation": [{"@type": "Hospital", "name": "Apollo Hospitals, Golf Course Road, Gurugram", "url": APOLLO_PROFILE}],
             "alumniOf": [{"@type": "Hospital", "name": "Medanta – The Medicity, Gurugram"}],
             "worksFor": {"@type": "Physician", "@id": "https://drlochab.com/#physician", "name": "Dr. Kshitij Lochab"}}
