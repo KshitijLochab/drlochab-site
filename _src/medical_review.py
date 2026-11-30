@@ -21,15 +21,18 @@ REVIEW_LOG = {  # 21 Nov 2026: Dr. Lochab confirmed in chat that he reviewed the
  "/answers/blood-in-stool-always-piles/": "2026-11-21",
  "/answers/diet-in-jaundice/": "2026-11-21",
  "/answers/gas-and-bloating/": "2026-11-21",
- "/answers/high-sgpt-sgot-liver-function-test/": "2026-11-21",
  "/answers/is-endoscopy-painful/": "2026-11-21",
  "/answers/is-fatty-liver-reversible/": "2026-11-21",
  "/answers/is-ibs-dangerous/": "2026-11-21",
- "/answers/typhoid-fever/": "2026-11-21",
  "/answers/when-is-acidity-serious/": "2026-11-21",
  "/conditions/h-pylori-gastritis-ulcer/": "2026-11-21",
  "/conditions/hepatitis-b-c/": "2026-11-21",
  "/diet-charts/acidity-gastritis/": "2026-11-21",
+ # 30 Nov 2026: Dr. Lochab asked for that day's review date on the 4 pages changed in PR #36 (Search Console follow-up)
+ "/answers/high-sgpt-sgot-liver-function-test/": "2026-11-30",
+ "/answers/liver-abscess/": "2026-11-30",
+ "/answers/typhoid-fever/": "2026-11-30",
+ "/answers/worms-in-stomach/": "2026-11-30",
 }          # "/conditions/slug/": "YYYY-MM-DD", English path; the Hindi twin follows automatically (overrides REVIEW_ALL)
 # 31 Oct 2026: Dr. Lochab asked for the reviewed-by line with that day's date on the medical pages. Every page under these sections
 # gets it; when a page is reviewed again, put its new date in REVIEW_LOG (or move REVIEW_ALL forward after a full review).
