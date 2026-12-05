@@ -7,6 +7,8 @@ Requirements: Python 3 with Pillow, Node.js.
 
     sh _src/publish.sh
 
+Build from a full clone (`git fetch --unshallow` first if the clone is shallow): `datePublished` comes from the first commit of each page, and a shallow clone shifts it (the build prints a warning).
+
 This runs `build_site.py` (English home, Hindi home, and all condition, procedure and answer pages via `build_pages.py`) into `_src/site/`, then copies the result to the repository root. The live tip files (`/tips.json`, `/ibs.json`, `/hi/tips.json`, `/hi/ibs.json`) are never overwritten; the copies in `_src` only exist so the build runs.
 
 ## Where content lives
