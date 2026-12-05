@@ -40,7 +40,7 @@ def render(out, pairs):
         "- Treats: acidity and GERD, H. pylori, gastritis and ulcers, swallowing problems, fatty liver, hepatitis B and C, jaundice, cirrhosis, "
         "gallstones and bile duct stones, pancreatitis, pancreatic cysts, IBS, ulcerative colitis and Crohn's disease, constipation, colon polyps",
         "- Procedures: upper GI endoscopy, colonoscopy, endoscopic ultrasound (EUS), ERCP, variceal banding, polyp removal and EMR, "
-        "endoscopic control of bleeding, PEG feeding tubes, dilatation and stenting, capsule endoscopy",
+        "endoscopic control of bleeding, PEG feeding tubes, dilatation and stenting, capsule endoscopy; he performs these himself at Apollo Hospitals, Golf Course Road. Arcura Clinic and Apollo Clinic, Sector 52 are for consultations only",
         "- Online: https://drlochab.com (English), https://drlochab.com/hi/ (Hindi), Instagram @drlochab, https://www.linkedin.com/in/drlochab/, "
         "Apollo Hospitals profile https://www.apollohospitals.com/doctors/gastroenterologist/gurugram/dr-kshitij-lochab, https://arcuracare.com/dr-kshitij-lochab/",
         "",
