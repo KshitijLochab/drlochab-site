@@ -71,6 +71,14 @@ def social_html(lang):
             f'<a href="https://www.linkedin.com/in/drlochab/" target="_blank" rel="noopener">{b}</a> · '
             f'<a href="{APOLLO_PROFILE}" target="_blank" rel="noopener">{d}</a> · '
             f'<a href="https://arcuracare.com/dr-kshitij-lochab/" target="_blank" rel="noopener">{c}</a></p>')
+# 5 Dec 2026: the playbook's "Apollo profile" rule now says Corrected, so the four main procedure pages link his Apollo Hospitals profile for booking.
+APOLLO_BOOK_PROCS = ("upper-gi-endoscopy", "colonoscopy", "endoscopic-ultrasound-eus", "ercp")
+APOLLO_BOOK = {"en": ("He performs this test himself at Apollo Hospitals, Golf Course Road. Arcura Clinic and Apollo Clinic are for consultations only.", "Book at Apollo Hospitals"),
+               "hi": ("यह जाँच वे ख़ुद अपोलो हॉस्पिटल्स, गोल्फ़ कोर्स रोड में करते हैं। आर्क्योरा क्लिनिक और अपोलो क्लिनिक में सिर्फ़ परामर्श होता है।", "अपोलो हॉस्पिटल्स में अपॉइंटमेंट")}
+def apollo_book(lang, slug):
+    if slug not in APOLLO_BOOK_PROCS: return ""
+    txt, lbl = APOLLO_BOOK[lang]
+    return (f'<p>{e(txt)}</p><p><a class="btn btn-ghost btn-sm" href="{APOLLO_PROFILE}" target="_blank" rel="noopener" data-ev="apollo-book">{e(lbl)} →</a></p>')
 CHANNEL_TXT = {"en": ("Get a daily gut-health tip on WhatsApp", "Join the channel"), "hi": ("पेट की सेहत की रोज़ की सलाह WhatsApp पर पाएँ", "चैनल से जुड़ें")}
 
 TRACK_CONDS = {"ibs-irritable-bowel-syndrome", "constipation", "acidity-reflux-gerd", "ulcerative-colitis-crohns-disease", "h-pylori-gastritis-ulcer"}
@@ -127,7 +135,7 @@ L = {
    special="ख़ास गाइड:", special_p="अपनी स्थिति के लिए गाइड पढ़ें, जिसमें खाने की सलाह और ख़तरे के संकेत दिए गए हैं।",
    about="यह कैसे होता है", prep="प्रोसीजर से पहले", day="प्रोसीजर वाले दिन", glance="एक नज़र में", after="प्रोसीजर के बाद",
    alarm="इनमें से कुछ भी हो तो तुरंत डॉक्टर को दिखाएँ", alts="दूसरी जाँचें और विकल्प", where="गुरुग्राम (गुड़गाँव) में {n}",
-   where_p="डॉ. क्षितिज लोचब, कंसल्टेंट गैस्ट्रोएंटेरोलॉजिस्ट और थेराप्यूटिक एंडोस्कोपिस्ट (DrNB गैस्ट्रोएंटेरोलॉजी, मेदांता; EUS और ERCP में एडवांस्ड फ़ेलोशिप), गुरुग्राम (गुड़गाँव) में आर्क्योरा क्लिनिक, M2K कॉर्पोरेट पार्क, सेक्टर 51, और अपोलो हॉस्पिटल्स, गोल्फ़ कोर्स रोड में मरीज़ देखते हैं। अपॉइंटमेंट के लिए +91 96671 04882 पर कॉल या WhatsApp करें। मिलने से पहले रिपोर्ट दिखाने के लिए वीडियो कंसल्टेशन भी उपलब्ध है।"),
+   where_p="डॉ. क्षितिज लोचब, कंसल्टेंट गैस्ट्रोएंटेरोलॉजिस्ट और थेराप्यूटिक एंडोस्कोपिस्ट (DrNB गैस्ट्रोएंटेरोलॉजी, मेदांता; EUS और ERCP में एडवांस्ड फ़ेलोशिप), गुरुग्राम (गुड़गाँव) में अपोलो हॉस्पिटल्स, गोल्फ़ कोर्स रोड (मंगलवार, गुरुवार और शनिवार, शाम 4 से 6 बजे), अपोलो क्लिनिक, सेक्टर 52 (सोमवार, बुधवार और शुक्रवार, शाम 6 से रात 8 बजे) और आर्क्योरा क्लिनिक, सेक्टर 51 (मंगलवार, गुरुवार और शनिवार, शाम 6:30 से रात 8 बजे) में मरीज़ देखते हैं। दिन में अर्जेंट परामर्श सिर्फ़ अपोलो हॉस्पिटल्स में होता है। अपॉइंटमेंट के लिए +91 96671 04882 पर कॉल या WhatsApp करें। मिलने से पहले रिपोर्ट दिखाने के लिए वीडियो कंसल्टेशन भी उपलब्ध है।"),
 }
 
 e = lambda s: html.escape(s, quote=True)
@@ -565,7 +573,7 @@ def build():
             if M.get("alts"): body.append(sec(Q("alts"), f"<p>{e(M['alts'])}</p>"))
             body.append(sec(Q("treats"), links([(url(lang, "conditions", seo_en.CONDS[j]["slug"]), d["CONDITIONS"][j]["n"]) for j in base["conds"]])))
             body.append(guide_notes(lang, "procs", i))
-            if M: body.append(sec(Q("where"), f"<p>{e(t['where_p'])}</p>"))
+            if M: body.append(sec(Q("where"), f"<p>{e(t['where_p'])}</p>" + apollo_book(lang, base["slug"])))
             body.append(faq_html(lang, faqs))
             if base["answer"]:
                 body.append(f'<section><h2>{t["read"]}</h2>' + links(answer_links(lang, S, base["answer"])) + "</section>")

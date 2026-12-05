@@ -56,7 +56,10 @@ CHANGED = {"/answers/burping-and-hiccups/": "2026-10-31", "/diet-charts/pancreat
            # 30 Nov 2026 (from Search Console): question headings and new sections on these four pages
            **{f"/answers/{s_}/": "2026-11-30" for s_ in ("liver-abscess", "high-sgpt-sgot-liver-function-test", "typhoid-fever", "worms-in-stomach")},
            # 30 Nov 2026: clearer title, a GI "when to call your doctor" section and a link to the new GLP-1 page
-           "/answers/weight-loss-injections-and-gut/": "2026-11-30"}
+           "/answers/weight-loss-injections-and-gut/": "2026-11-30",
+           # 5 Dec 2026: "Where can I get ... in Gurugram?" now says he performs it himself at Apollo Hospitals, Golf Course Road; booking link on four pages
+           **{f"/procedures/{s_}/": "2026-12-05" for s_ in ("upper-gi-endoscopy", "colonoscopy", "endoscopic-ultrasound-eus", "ercp",
+                                                            "polyp-removal-emr", "peg-feeding-tube", "dilatation-stenting")}}
 DEEP_DATE = "2026-10-31"
 
 # key: (authors, title, journal, year, doi)
@@ -136,6 +139,11 @@ def published(path):
         import subprocess
         _PUB = {}
         try:
+            # 5 Dec 2026: a shallow clone hides the first commits, so datePublished drifts to the clone's oldest commit.
+            sh = subprocess.run(["git", "rev-parse", "--is-shallow-repository"], cwd=os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                                capture_output=True, text=True, timeout=30).stdout.strip()
+            if sh == "true":
+                print("WARNING: shallow git clone; datePublished will be wrong. Run 'git fetch --unshallow' and build again.")
             out = subprocess.run(["git", "log", "--diff-filter=A", "--reverse", "--format=@%as", "--name-only", "--", "*index.html"],
                                  cwd=os.path.dirname(os.path.dirname(os.path.abspath(__file__))), capture_output=True, text=True, timeout=60).stdout
             day = None

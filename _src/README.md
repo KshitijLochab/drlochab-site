@@ -7,6 +7,8 @@ Requirements: Python 3 with Pillow, Node.js.
 
     sh _src/publish.sh
 
+Build from a full clone (`git fetch --unshallow` first if the clone is shallow): `datePublished` comes from the first commit of each page, and a shallow clone shifts it (the build prints a warning).
+
 This runs `build_site.py` (English home, Hindi home, and all condition, procedure and answer pages via `build_pages.py`) into `_src/site/`, then copies the result to the repository root. The live tip files (`/tips.json`, `/ibs.json`, `/hi/tips.json`, `/hi/ibs.json`) are never overwritten; the copies in `_src` only exist so the build runs.
 
 ## Where content lives
@@ -37,6 +39,7 @@ Requirements: Python Playwright with Chromium (`python3 -m playwright install ch
 - `social/week_2026_11_16.py`: week of 16 Nov 2026 (Myth or fact? piles carousel, undigested food in stool carousel for World Toilet Day, Dev Uthani Ekadashi in Hindi, Google post, 3 WhatsApp Status, broadcast).
 - `social/week_2026_11_23.py`: week of 23 Nov 2026 (Myth or fact? biopsy carousel, nausea and vomiting carousel, Guru Nanak Jayanti langar post in Hindi, Google post, 3 WhatsApp Status, broadcast).
 - `social/week_2026_11_30.py`: week of 30 Nov 2026 (WhatsApp only: 3 Status images in three different styles (labelled diagram, comic strip, whiteboard sketch in Hindi) and the broadcast; Instagram and Google come from the Buffer tasks).
+- `social/week_2026_12_07.py`: week of 7 Dec 2026 (WhatsApp only: left side pain infographic, weight-loss injection split screen, Hindi wedding-buffet flat vector, broadcast).
 - `social/log.md`: what has already been made and posted, to avoid repeats.
 
 See `BRAND.md` for colours, type, voice and rules.

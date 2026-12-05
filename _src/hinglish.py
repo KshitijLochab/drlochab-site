@@ -54,6 +54,7 @@ AKA = {
  "glp-1-medicines-who-should-take-them": ["semaglutide injection kis liye hai", "tirzepatide uses in hindi", "motapa kam karne ka injection", "wajan kam karne wala injection ke side effect"],
  "low-haemoglobin-iron-deficiency-gut": ["khoon ki kami ka karan", "hemoglobin kam hone ke karan", "iron ki kami ke lakshan", "khoon ki kami me endoscopy"],
  "nausea-and-vomiting": ["ji machlana", "ulti jaisa lagna", "ji michlane ka karan", "subah ulti jaisa lagna"],
+ "pain-in-left-side-of-abdomen": ["pet me baye taraf dard", "pet ke left side me dard", "left side pet dard ka karan", "baayi pasli ke niche dard"],
  "loss-of-appetite": ["bhook na lagna", "bhukh kam lagne ka karan", "khana khane ka man na karna"],
  "burping-and-hiccups": ["baar baar dakar aana", "hichki kaise roke"],
  "how-much-alcohol-is-safe-for-liver": ["sharab se liver kharab"],

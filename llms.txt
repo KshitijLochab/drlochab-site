@@ -13,7 +13,7 @@
 - Appointments and video consultations: call or WhatsApp +91 96671 04882
 - Sees adults and teenagers aged 12 and above; consults in English and Hindi
 - Treats: acidity and GERD, H. pylori, gastritis and ulcers, swallowing problems, fatty liver, hepatitis B and C, jaundice, cirrhosis, gallstones and bile duct stones, pancreatitis, pancreatic cysts, IBS, ulcerative colitis and Crohn's disease, constipation, colon polyps
-- Procedures: upper GI endoscopy, colonoscopy, endoscopic ultrasound (EUS), ERCP, variceal banding, polyp removal and EMR, endoscopic control of bleeding, PEG feeding tubes, dilatation and stenting, capsule endoscopy
+- Procedures: upper GI endoscopy, colonoscopy, endoscopic ultrasound (EUS), ERCP, variceal banding, polyp removal and EMR, endoscopic control of bleeding, PEG feeding tubes, dilatation and stenting, capsule endoscopy; he performs these himself at Apollo Hospitals, Golf Course Road. Arcura Clinic and Apollo Clinic, Sector 52 are for consultations only
 - Online: https://drlochab.com (English), https://drlochab.com/hi/ (Hindi), Instagram @drlochab, https://www.linkedin.com/in/drlochab/, Apollo Hospitals profile https://www.apollohospitals.com/doctors/gastroenterologist/gurugram/dr-kshitij-lochab, https://arcuracare.com/dr-kshitij-lochab/
 
 Every page below also exists in Hindi at the same path under /hi/ (for example /hi/conditions/fatty-liver/).
@@ -96,6 +96,7 @@ Every page below also exists in Hindi at the same path under /hi/ (for example /
 - [Feeling nauseous or vomiting: what causes it, and when is it serious?](https://drlochab.com/answers/nausea-and-vomiting/): Nausea and vomiting (ji machlana, feeling like vomiting): common short-lived causes, stomach, liver and other causes that need a check-up.
 - [What are the warning signs of food pipe (oesophageal) cancer?](https://drlochab.com/answers/oesophageal-cancer/): Food pipe (oesophageal) cancer: difficulty swallowing that gets worse, weight loss and other warning signs.
 - [Why do I still have pain after gallbladder removal?](https://drlochab.com/answers/pain-after-gallbladder-removal/): Pain or problems after gallbladder removal (post-cholecystectomy syndrome): retained bile duct stones, bile leak, loose motions, acidity and other causes.
+- [Pain in the left side of the abdomen: what could it be, and when is it serious?](https://drlochab.com/answers/pain-in-left-side-of-abdomen/): Pain in the left side of the abdomen (pet ke baayein taraf dard): common causes in the upper and lower left belly and what helps at home.
 - [Pain under the right ribs: is it the liver, the gallbladder or something else?](https://drlochab.com/answers/pain-under-right-ribs/): Pain under the right ribs (right upper belly): common causes such as gallstones, liver problems, ulcers and muscle strain and clues from the type of pain.
 - [What are the warning signs of pancreatic cancer?](https://drlochab.com/answers/pancreatic-cancer/): Pancreatic cancer warning signs: painless jaundice, pain spreading to the back, weight loss and new diabetes after 50; risk factors.
 - [What is a pancreatic pseudocyst or walled-off necrosis?](https://drlochab.com/answers/pancreatic-pseudocyst-walled-off-necrosis/): Pancreatic pseudocyst and walled-off necrosis after pancreatitis: when fluid collections need treatment and symptoms.
