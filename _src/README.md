@@ -40,6 +40,7 @@ Requirements: Python Playwright with Chromium (`python3 -m playwright install ch
 - `social/week_2026_11_23.py`: week of 23 Nov 2026 (Myth or fact? biopsy carousel, nausea and vomiting carousel, Guru Nanak Jayanti langar post in Hindi, Google post, 3 WhatsApp Status, broadcast).
 - `social/week_2026_11_30.py`: week of 30 Nov 2026 (WhatsApp only: 3 Status images in three different styles (labelled diagram, comic strip, whiteboard sketch in Hindi) and the broadcast; Instagram and Google come from the Buffer tasks).
 - `social/week_2026_12_07.py`: week of 7 Dec 2026 (WhatsApp only: left side pain infographic, weight-loss injection split screen, Hindi wedding-buffet flat vector, broadcast).
+- `social/week_2026_12_14.py`: week of 14 Dec 2026 (WhatsApp only: B12 isometric 3D path, Hindi Kharmas winter-sweets thali flat-lay, winter stomach bug photo-led with his portrait, broadcast).
 - `social/log.md`: what has already been made and posted, to avoid repeats.
 
 See `BRAND.md` for colours, type, voice and rules.
@@ -180,3 +181,6 @@ Audit of all 219 pages (script errors, failed requests, overflow at 320/360/1280
 
 ### 26 Nov 2026: Apollo Hospitals doctor profile
 - His profile https://www.apollohospitals.com/doctors/gastroenterologist/gurugram/dr-kshitij-lochab is linked from the home page Apollo Hospitals card, every page footer, the About page ("Find me online", first) and the Gurgaon page buttons (EN + HI), and is in structured data (sameAs on the Physician and Person, Person `affiliation` Apollo Hospitals) and llms.txt. Constants: `local_pages.APOLLO_PROFILE`, `build_pages.APOLLO_PROFILE`, `clinics.APOLLO_HOSP["profile"]`.
+
+### 12 Dec 2026: procedure "Read next" lists
+- `seo_en.PROCS[...]["answer"]` may be a list of answer slugs: the endoscopy, colonoscopy, EUS and ERCP pages now list 4 related answers each. `build_pages.ANSWER_SEE` also links blood in stool → low haemoglobin, and the iron and B12 pages to each other.
