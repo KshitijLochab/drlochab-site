@@ -26,7 +26,7 @@ schema = {
     "telephone": "+91-9667104882",
     "image": "https://drlochab.com/dr-lochab.jpg",
     "logo": "https://drlochab.com/logo-mark.png",
-    "sameAs": ["https://share.google/9ZndZsg6NHVxeQfYl", "https://www.apollohospitals.com/doctors/gastroenterologist/gurugram/dr-kshitij-lochab", "https://www.justdial.com/Gurgaon/Dr-Kshitij-Lochab-In-Front-Of-Cloudnine-Hospital-Gurgaon-Sector-51/011PXX11-XX11-260716174229-V1E9_BZDET"],
+    "sameAs": ["https://share.google/9ZndZsg6NHVxeQfYl", "https://www.apollohospitals.com/doctors/gastroenterologist/gurugram/dr-kshitij-lochab", "https://www.practo.com/gurgaon/doctor/kshitij-lochab-gastroenterologist", "https://www.apollo247.com/doctors/dr-kshitij-lochab-4c5e52b2-7d9a-4bca-b660-e7fae7a2dea0", "https://www.justdial.com/Gurgaon/Dr-Kshitij-Lochab-In-Front-Of-Cloudnine-Hospital-Gurgaon-Sector-51/011PXX11-XX11-260716174229-V1E9_BZDET"],
     "availableLanguage": ["English", "Hindi"],
     "address": {
         "@type": "PostalAddress",

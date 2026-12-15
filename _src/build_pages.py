@@ -62,15 +62,22 @@ def add_counter(html_text, lang):
     html_text = html_text.replace('<p class="ai-note">', f'<p class="ai-note">{COUNTER_NOTE[lang]} ', 1)
     return html_text.replace("</body>", counter_js() + "</body>", 1)
 FOOT_LINKS = {"en": ("About Dr. Lochab", "Gastroenterologist in Gurgaon", "Gut health tracker"), "hi": ("डॉ. लोचब के बारे में", "गुड़गाँव में गैस्ट्रोएंटेरोलॉजिस्ट", "पेट की सेहत का ट्रैकर")}
-SOCIAL = {"en": ("Instagram @drlochab", "LinkedIn", "Profile on Arcura Clinic", "Profile on Apollo Hospitals"), "hi": ("Instagram @drlochab", "LinkedIn", "आर्क्योरा क्लिनिक पर प्रोफ़ाइल", "अपोलो हॉस्पिटल्स पर प्रोफ़ाइल")}
+SOCIAL = {"en": ("Instagram @drlochab", "LinkedIn", "Profile on Arcura Clinic", "Profile on Apollo Hospitals", "Practo", "Apollo 24|7"),
+          "hi": ("Instagram @drlochab", "LinkedIn", "आर्क्योरा क्लिनिक पर प्रोफ़ाइल", "अपोलो हॉस्पिटल्स पर प्रोफ़ाइल", "Practo", "अपोलो 24|7")}
 APOLLO_PROFILE = "https://www.apollohospitals.com/doctors/gastroenterologist/gurugram/dr-kshitij-lochab"
+# 15 Dec 2026 (his request): his Practo profile (Arcura, Sector 51: clinic visit and video consult) and his Apollo 24|7 profile
+# (Apollo Clinic, Sector 52: clinic visit and online consult). Tracking parameters removed from both links.
+PRACTO = "https://www.practo.com/gurgaon/doctor/kshitij-lochab-gastroenterologist"
+APOLLO247 = "https://www.apollo247.com/doctors/dr-kshitij-lochab-4c5e52b2-7d9a-4bca-b660-e7fae7a2dea0"
 
 def social_html(lang):
-    a, b, c, d = SOCIAL[lang]
+    a, b, c, d, p, q = SOCIAL[lang]
     return (f'<p class="foot-social"><a href="https://www.instagram.com/drlochab/" target="_blank" rel="noopener">{a}</a> · '
             f'<a href="https://www.linkedin.com/in/drlochab/" target="_blank" rel="noopener">{b}</a> · '
             f'<a href="{APOLLO_PROFILE}" target="_blank" rel="noopener">{d}</a> · '
-            f'<a href="https://arcuracare.com/dr-kshitij-lochab/" target="_blank" rel="noopener">{c}</a></p>')
+            f'<a href="https://arcuracare.com/dr-kshitij-lochab/" target="_blank" rel="noopener">{c}</a> · '
+            f'<a href="{PRACTO}" target="_blank" rel="noopener">{p}</a> · '
+            f'<a href="{APOLLO247}" target="_blank" rel="noopener">{q}</a></p>')
 # 5 Dec 2026: the playbook's "Apollo profile" rule now says Corrected, so the four main procedure pages link his Apollo Hospitals profile for booking.
 APOLLO_BOOK_PROCS = ("upper-gi-endoscopy", "colonoscopy", "endoscopic-ultrasound-eus", "ercp")
 APOLLO_BOOK = {"en": ("He performs this test himself at Apollo Hospitals, Golf Course Road. Arcura Clinic and Apollo Clinic are for consultations only.", "Book at Apollo Hospitals"),
@@ -355,7 +362,7 @@ def footer(lang, diet=True):
 
 def physician(lang):
     return {"@type": "Physician", "@id": "https://drlochab.com/#physician", "name": "Dr. Kshitij Lochab", "url": SITE + pre(lang), "medicalSpecialty": "Gastroenterologic",
-            "sameAs": ["https://share.google/9ZndZsg6NHVxeQfYl", "https://www.instagram.com/drlochab/", "https://www.linkedin.com/in/drlochab/", APOLLO_PROFILE, "https://arcuracare.com/dr-kshitij-lochab/", "https://www.justdial.com/Gurgaon/Dr-Kshitij-Lochab-In-Front-Of-Cloudnine-Hospital-Gurgaon-Sector-51/011PXX11-XX11-260716174229-V1E9_BZDET"],
+            "sameAs": ["https://share.google/9ZndZsg6NHVxeQfYl", "https://www.instagram.com/drlochab/", "https://www.linkedin.com/in/drlochab/", APOLLO_PROFILE, "https://arcuracare.com/dr-kshitij-lochab/", PRACTO, APOLLO247, "https://www.justdial.com/Gurgaon/Dr-Kshitij-Lochab-In-Front-Of-Cloudnine-Hospital-Gurgaon-Sector-51/011PXX11-XX11-260716174229-V1E9_BZDET"],
             "telephone": "+91-9667104882", "address": {"@type": "PostalAddress", "streetAddress": "Arcura Clinic, M2K Corporate Park, 14, Mayfield Garden, Sector 51",
             "addressLocality": "Gurugram", "addressRegion": "Haryana", "postalCode": "122003", "addressCountry": "IN"}}
 
@@ -366,7 +373,7 @@ def person(lang):
     return {"@type": "Person", "@id": "https://drlochab.com/#person", "name": "Dr. Kshitij Lochab", "honorificPrefix": "Dr.",
             "jobTitle": "Consultant Gastroenterologist and Therapeutic Endoscopist", "url": f"{SITE}{pre(lang)}{ABOUT_SLUG}/",
             "image": f"{SITE}/dr-lochab.jpg", "knowsLanguage": ["en", "hi"],
-            "sameAs": ["https://www.instagram.com/drlochab/", "https://www.linkedin.com/in/drlochab/", APOLLO_PROFILE, "https://arcuracare.com/dr-kshitij-lochab/", "https://www.justdial.com/Gurgaon/Dr-Kshitij-Lochab-In-Front-Of-Cloudnine-Hospital-Gurgaon-Sector-51/011PXX11-XX11-260716174229-V1E9_BZDET"],
+            "sameAs": ["https://www.instagram.com/drlochab/", "https://www.linkedin.com/in/drlochab/", APOLLO_PROFILE, "https://arcuracare.com/dr-kshitij-lochab/", PRACTO, APOLLO247, "https://www.justdial.com/Gurgaon/Dr-Kshitij-Lochab-In-Front-Of-Cloudnine-Hospital-Gurgaon-Sector-51/011PXX11-XX11-260716174229-V1E9_BZDET"],
             "affiliation": [{"@type": "Hospital", "name": "Apollo Hospitals, Golf Course Road, Gurugram", "url": APOLLO_PROFILE}],
             "alumniOf": [{"@type": "Hospital", "name": "Medanta – The Medicity, Gurugram"}],
             "worksFor": {"@type": "Physician", "@id": "https://drlochab.com/#physician", "name": "Dr. Kshitij Lochab"}}
