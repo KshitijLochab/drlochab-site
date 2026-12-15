@@ -180,3 +180,6 @@ Audit of all 219 pages (script errors, failed requests, overflow at 320/360/1280
 
 ### 26 Nov 2026: Apollo Hospitals doctor profile
 - His profile https://www.apollohospitals.com/doctors/gastroenterologist/gurugram/dr-kshitij-lochab is linked from the home page Apollo Hospitals card, every page footer, the About page ("Find me online", first) and the Gurgaon page buttons (EN + HI), and is in structured data (sameAs on the Physician and Person, Person `affiliation` Apollo Hospitals) and llms.txt. Constants: `local_pages.APOLLO_PROFILE`, `build_pages.APOLLO_PROFILE`, `clinics.APOLLO_HOSP["profile"]`.
+
+### 15 Dec 2026: Practo and Apollo 24|7 profiles
+- At his request: Practo (https://www.practo.com/gurgaon/doctor/kshitij-lochab-gastroenterologist, Arcura Clinic: clinic visit and video consult) and Apollo 24|7 (https://www.apollo247.com/doctors/dr-kshitij-lochab-4c5e52b2-7d9a-4bca-b660-e7fae7a2dea0, Apollo Clinic, Sector 52: clinic visit and online consult) are linked from every page footer, "Find me online" on the About page, the Gurgaon page buttons (EN + HI), sameAs on the Physician and Person structured data, and llms.txt. Constants: `build_pages.PRACTO` / `APOLLO247`, `local_pages.PRACTO` / `APOLLO247`. Tracking parameters are stripped from both links. Apollo Hospitals' own Practo listing for him can be added the same way once it is live.
