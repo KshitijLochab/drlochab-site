@@ -60,10 +60,11 @@ APOLLO_HOSP = dict(
 )
 
 def schedule(lang):
-    """All three OPDs as (place line, days and hours) in the page language, in weekly order of first session."""
-    return [(APOLLO_HOSP[lang]["line"], APOLLO_HOSP[lang]["short"]),
+    """All three OPDs as (place line, days and hours) in the page language. 18 Dec 2026: one order everywhere, as on the home page:
+    Arcura Clinic, Apollo Clinic, Apollo Hospitals."""
+    return [("Arcura Clinic, Sector 51, Gurugram" if lang == "en" else "आर्क्योरा क्लिनिक, सेक्टर 51, गुरुग्राम", ARCURA[lang]["short"]),
             (APOLLO_CLINIC[lang]["line"], APOLLO_CLINIC[lang]["short"]),
-            ("Arcura Clinic, Sector 51, Gurugram" if lang == "en" else "आर्क्योरा क्लिनिक, सेक्टर 51, गुरुग्राम", ARCURA[lang]["short"])]
+            (APOLLO_HOSP[lang]["line"], APOLLO_HOSP[lang]["short"])]
 
 def schedule_sentence(lang):
     """One sentence with every OPD, for FAQs and llms.txt."""

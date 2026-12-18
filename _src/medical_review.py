@@ -33,6 +33,10 @@ REVIEW_LOG = {  # 21 Nov 2026: Dr. Lochab confirmed in chat that he reviewed the
  "/answers/liver-abscess/": "2026-11-30",
  "/answers/typhoid-fever/": "2026-11-30",
  "/answers/worms-in-stomach/": "2026-11-30",
+ # 18 Dec 2026: Dr. Lochab confirmed in chat that the newer pages were medically reviewed on 15 Dec 2026
+ "/answers/glp-1-medicines-who-should-take-them/": "2026-12-15",
+ "/answers/low-haemoglobin-iron-deficiency-gut/": "2026-12-15",
+ "/answers/pain-in-left-side-of-abdomen/": "2026-12-15",
 }          # "/conditions/slug/": "YYYY-MM-DD", English path; the Hindi twin follows automatically (overrides REVIEW_ALL)
 # 31 Oct 2026: Dr. Lochab asked for the reviewed-by line with that day's date on the medical pages. Every page under these sections
 # gets it; when a page is reviewed again, put its new date in REVIEW_LOG (or move REVIEW_ALL forward after a full review).

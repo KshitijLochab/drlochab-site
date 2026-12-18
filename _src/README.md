@@ -183,3 +183,13 @@ Audit of all 219 pages (script errors, failed requests, overflow at 320/360/1280
 
 ### 15 Dec 2026: Practo and Apollo 24|7 profiles
 - At his request: Practo (https://www.practo.com/gurgaon/doctor/kshitij-lochab-gastroenterologist, Arcura Clinic: clinic visit and video consult) and Apollo 24|7 (https://www.apollo247.com/doctors/dr-kshitij-lochab-4c5e52b2-7d9a-4bca-b660-e7fae7a2dea0, Apollo Clinic, Sector 52: clinic visit and online consult) are linked from every page footer, "Find me online" on the About page, the Gurgaon page buttons (EN + HI), sameAs on the Physician and Person structured data, and llms.txt. Constants: `build_pages.PRACTO` / `APOLLO247`, `local_pages.PRACTO` / `APOLLO247`. Tracking parameters are stripped from both links. Apollo Hospitals' own Practo listing for him can be added the same way once it is live.
+
+### 18 Dec 2026: fixes from the 6 Dec review, search titles, two new pages
+- Phones: one slim bottom bar on every page, Call · WhatsApp · Clinics (`build_pages.footer`, home `#fabs`; CSS in `pages.css` and `lochab-gastro.html`). The floating "Diet charts" pill is gone (it covered the hero and article text); diet charts stay in the header, footer and home cards. The bar still hides while the top or doc-strip Call/WhatsApp buttons are on screen.
+- Home desktop hero: "Associate Consultant, Apollo Hospitals" credential and a "Consults at" line with the live next-clinic text (`#openNow2`, filled by the same script as `#openNow`). Home descriptions name all three clinics.
+- One clinic order everywhere: Arcura Clinic, Apollo Clinic, Apollo Hospitals (`clinics.schedule`). Gurgaon page kicker names all three places and its duplicate Apollo line is gone; About card lists all three sessions (desktop); author box names all three places.
+- WhatsApp booking messages end with a "Preferred clinic (Arcura / Apollo Clinic / Apollo Hospitals):" line.
+- New pages `info_pages.py`: /your-first-visit/ and /for-doctors/ (EN + HI), linked from every footer, the Gurgaon page and llms.txt.
+- Search titles rewritten for pages with impressions but no clicks (jaundice diet, burping and hiccups, pancreatitis and gallstone diet charts).
+- Reviewed 15 Dec 2026 (his confirmation): GLP-1, low haemoglobin and left side pain answer pages (`medical_review.REVIEW_LOG`).
+- Google Business Profile (Arcura): website button now https://drlochab.com/gastroenterologist-in-gurgaon/?utm_source=google&utm_medium=organic&utm_campaign=gbp-arcura (GoatCounter shows it as campaign gbp-arcura); appointment link is the Practo profile (15 Dec).
