@@ -308,9 +308,11 @@ WA_ICON = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-wi
 PHONE_SVG = ('<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.2 15.2 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1'
              'A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" fill="currentColor"/></svg>')
 # 12 Nov 2026: short labels for the phone buttons (Call next to WhatsApp everywhere, at Dr. Lochab's request)
-TAP = {"en": dict(call="Call", call_aria="Call the clinic", wa="WhatsApp", book="Book", book_aria="Book a visit on WhatsApp",
+PIN_SVG = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+           '<path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>')
+TAP = {"en": dict(call="Call", call_aria="Call the clinic", wa="WhatsApp", book="Book", book_aria="Book a visit on WhatsApp", clinics="Clinics", clinics_aria="Clinic timings and directions",
                   where="Gastroenterologist · Gurugram: Sector 51, Sector 52, Golf Course Road", strip="Book a consultation"),
-       "hi": dict(call="कॉल करें", call_aria="क्लिनिक को कॉल करें", wa="WhatsApp", book="अपॉइंटमेंट", book_aria="WhatsApp पर अपॉइंटमेंट लें",
+       "hi": dict(call="कॉल करें", call_aria="क्लिनिक को कॉल करें", wa="WhatsApp", book="अपॉइंटमेंट", book_aria="WhatsApp पर अपॉइंटमेंट लें", clinics="क्लिनिक", clinics_aria="क्लिनिक का समय और रास्ता",
                   where="गैस्ट्रोएंटेरोलॉजिस्ट · गुरुग्राम: सेक्टर 51, सेक्टर 52, गोल्फ़ कोर्स रोड", strip="अपॉइंटमेंट लें")}
 
 def diet_fab(lang, href):
@@ -356,12 +358,12 @@ def add_doc_strip(path, text):
 
 AI_NOTE = {'en': 'Prepared with AI assistance and reviewed by Dr. Kshitij Lochab.', 'hi': 'AI की सहायता से तैयार और डॉ. क्षितिज लोचब द्वारा समीक्षित।'}
 
+from info_pages import LINKS as INFO_LINKS
 def footer(lang, diet=True):
     t = L[lang]
-    fl = f'<p class="foot-links"><a href="{pre(lang)}about-dr-kshitij-lochab/">{FOOT_LINKS[lang][0]}</a> · <a href="{pre(lang)}gastroenterologist-in-gurgaon/">{FOOT_LINKS[lang][1]}</a> · <a href="{pre(lang)}tools/gut-tracker/">{FOOT_LINKS[lang][2]}</a> · <a href="{pre(lang)}diet-charts/">{L[lang]['dietnav']}</a></p>'
+    fl = f'<p class="foot-links"><a href="{pre(lang)}about-dr-kshitij-lochab/">{FOOT_LINKS[lang][0]}</a> · <a href="{pre(lang)}gastroenterologist-in-gurgaon/">{FOOT_LINKS[lang][1]}</a> · <a href="{pre(lang)}your-first-visit/">{INFO_LINKS[lang][0]}</a> · <a href="{pre(lang)}for-doctors/">{INFO_LINKS[lang][1]}</a> · <a href="{pre(lang)}tools/gut-tracker/">{FOOT_LINKS[lang][2]}</a> · <a href="{pre(lang)}diet-charts/">{L[lang]['dietnav']}</a></p>'
     return f"""<footer><div class="wrap">{channel_html(lang, "chan chan-foot")}{fl}{social_html(lang)}<p>{t['disc']}</p><p>Dr. Kshitij Lochab · {t['reg']} · {PHONE}</p><p>© 2026 Dr. Kshitij Lochab</p><p class="ai-note">{AI_NOTE[lang]}</p></div></footer>
-<nav class="fabs" aria-label="{t['quick']}"><a class="fab fab-call" href="tel:+919667104882" aria-label="{TAP[lang]['call_aria']}" data-ev="call-float">{PHONE_SVG}</a><a class="fab" href="{WA}" target="_blank" rel="noopener" aria-label="{TAP[lang]['book_aria']}" data-ev="wa-float">{WA_ICON}{TAP[lang]['book']}</a>
-{diet_fab(lang, pre(lang) + "diet-charts/") if diet else ""}</nav>
+<nav class="fabs" aria-label="{t['quick']}"><a class="fab fab-call" href="tel:+919667104882" aria-label="{TAP[lang]['call_aria']}" data-ev="call-float">{PHONE_SVG}<span>{TAP[lang]['call']}</span></a><a class="fab fab-wa" href="{WA}" target="_blank" rel="noopener" aria-label="{TAP[lang]['book_aria']}" data-ev="wa-float">{WA_ICON}<span>{TAP[lang]['wa']}</span></a><a class="fab fab-clinics" href="{pre(lang)}#visit" aria-label="{TAP[lang]['clinics_aria']}" data-ev="clinics-float">{PIN_SVG}<span>{TAP[lang]['clinics']}</span></a></nav>
 </body></html>"""
 
 def physician(lang):
@@ -395,9 +397,9 @@ def ld_page(lang, path, name, desc, about_type, about_name, faqs, mid_label, mid
         {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs]}]}
 
 SHARE_TXT = {"en": ("Share on WhatsApp", "Know someone who needs this? Send it to them on WhatsApp.", "From Dr. Kshitij Lochab, gastroenterologist:",
-                    "Hello Dr. Lochab, I would like to book a consultation. I was reading your page: {t}", "(Found you on drlochab.com)"),
+                    "Hello Dr. Lochab, I would like to book a consultation. I was reading your page: {t}\nPreferred clinic (Arcura / Apollo Clinic / Apollo Hospitals): ", "(Found you on drlochab.com)"),
              "hi": ("WhatsApp पर भेजें", "किसी अपने के काम आ सकता है? उन्हें WhatsApp पर भेजें।", "डॉ. क्षितिज लोचब, गैस्ट्रोएंटेरोलॉजिस्ट की ओर से:",
-                    "नमस्ते डॉ. लोचब, मुझे अपॉइंटमेंट लेना है। मैंने आपकी वेबसाइट पर यह पेज पढ़ा: {t}", "(drlochab.com से)")}
+                    "नमस्ते डॉ. लोचब, मुझे अपॉइंटमेंट लेना है। मैंने आपकी वेबसाइट पर यह पेज पढ़ा: {t}\nक्लिनिक (आर्क्योरा / अपोलो क्लिनिक / अपोलो हॉस्पिटल्स): ", "(drlochab.com से)")}
 
 def page_extras(path, text):
     """Every article page gets WhatsApp share links (under the byline and at the end) and booking links whose message names the page."""
@@ -425,12 +427,12 @@ AUTHOR = {
  "en": dict(h="About the author", role="Consultant Gastroenterologist and Therapeutic Endoscopist, Gurugram",
             cred=["DrNB Gastroenterology, Medanta – The Medicity (All-India Gold Medal)", "Advanced Fellowship in EUS and ERCP",
                   "Associate Consultant, Apollo Hospitals, Golf Course Road", "Haryana Medical Council Reg. No. HN\u201123524"],
-            p="Dr. Lochab sees adults and teenagers (12 and above) at Arcura Clinic, Sector 51, Gurugram, in English and Hindi. Every page on this site is prepared with AI assistance and reviewed by him.",
+            p="Dr. Lochab sees adults and teenagers (12 and above) at Arcura Clinic, Sector 51, Apollo Clinic, Sector 52, and Apollo Hospitals, Golf Course Road, Gurugram, in English and Hindi. Every page on this site is prepared with AI assistance and reviewed by him.",
             more="More about Dr. Lochab", alt="Dr. Kshitij Lochab"),
  "hi": dict(h="लेखक के बारे में", role="कंसल्टेंट गैस्ट्रोएंटेरोलॉजिस्ट और थेराप्यूटिक एंडोस्कोपिस्ट, गुरुग्राम",
             cred=["DrNB गैस्ट्रोएंटेरोलॉजी, मेदांता – द मेडिसिटी (ऑल-इंडिया गोल्ड मेडल)", "EUS और ERCP में एडवांस्ड फ़ेलोशिप",
                   "एसोसिएट कंसल्टेंट, अपोलो हॉस्पिटल्स, गोल्फ़ कोर्स रोड", "हरियाणा मेडिकल काउंसिल रजि. नं. HN\u201123524"],
-            p="डॉ. लोचब आर्क्योरा क्लिनिक, सेक्टर 51, गुरुग्राम में वयस्कों और 12 साल से बड़े बच्चों को हिंदी और अंग्रेज़ी में देखते हैं। इस साइट का हर पेज AI की सहायता से तैयार होता है और वे ख़ुद उसकी समीक्षा करते हैं।",
+            p="डॉ. लोचब आर्क्योरा क्लिनिक, सेक्टर 51, अपोलो क्लिनिक, सेक्टर 52, और अपोलो हॉस्पिटल्स, गोल्फ़ कोर्स रोड, गुरुग्राम में वयस्कों और 12 साल से बड़े बच्चों को हिंदी और अंग्रेज़ी में देखते हैं। इस साइट का हर पेज AI की सहायता से तैयार होता है और वे ख़ुद उसकी समीक्षा करते हैं।",
             more="डॉ. लोचब के बारे में और जानें", alt="डॉ. क्षितिज लोचब"),
 }
 
@@ -722,6 +724,10 @@ def build():
         pl = [(url(lang, "procedures", seo_en.PROCS[j]["slug"]), D[lang]["PROCS"][j]["n"]) for j in range(len(seo_en.PROCS))]
         for kind in ("local", "about"):
             path, path_en, path_hi, page = local_pages.render(lang, sys.modules[__name__], kind, cl, pl)
+            write(path, page); pages.append((path_en, path_hi))
+        import info_pages   # 18 Dec 2026: "Your first visit" and "For doctors"
+        for key in ("visit", "doctors"):
+            path, path_en, path_hi, page = info_pages.render(lang, sys.modules[__name__], key)
             write(path, page); pages.append((path_en, path_hi))
     # ---- diet charts and food diary
     import diet_charts

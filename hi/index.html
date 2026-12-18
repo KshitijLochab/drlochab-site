@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>डॉ. क्षितिज लोचब | गुड़गाँव में पेट और लिवर रोग विशेषज्ञ</title>
-<meta name="description" content="गुड़गाँव (गुरुग्राम) में गैस्ट्रोएंटेरोलॉजिस्ट, आर्क्योरा क्लिनिक, सेक्टर 51। एसिडिटी, फैटी लिवर, पीलिया और IBS की आसान जानकारी और डाइट चार्ट।">
+<meta name="description" content="गुड़गाँव में गैस्ट्रोएंटेरोलॉजिस्ट: आर्क्योरा क्लिनिक (सेक्टर 51), अपोलो क्लिनिक (सेक्टर 52) और अपोलो हॉस्पिटल्स। एसिडिटी, फैटी लिवर और पीलिया की आसान जानकारी।">
 <link rel="canonical" href="https://drlochab.com/hi/">
 <link rel="alternate" hreflang="en" href="https://drlochab.com/">
 <link rel="alternate" hreflang="hi" href="https://drlochab.com/hi/">
@@ -125,6 +125,8 @@ main>section:nth-of-type(n+2):not(#visit){content-visibility:auto;contain-intrin
 .creds{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:.92rem;color:var(--muted)}
 .creds span{display:flex;align-items:center;gap:7px}
 .creds span::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--warm)}
+.hero-where{margin-top:14px;font-size:.92rem;color:var(--muted);line-height:1.6}.hero-where b{color:var(--ink)}.hero-where .open-now{color:var(--accent);font-weight:600}
+@media (max-width:860px){.hero-where{display:none}}
 .hero .wrap{grid-template-columns:1.3fr 1fr;align-items:center}
 .portrait{margin:0;position:relative;min-width:0;justify-self:center;width:100%;max-width:440px}
 @media (min-width:861px){.portrait{align-self:start;position:sticky;top:calc(var(--hdr,70px) + 24px)}}
@@ -267,19 +269,19 @@ main>section:nth-of-type(n+2):not(#visit){content-visibility:auto;contain-intrin
 .faq details[open] summary::after{content:"−"}
 .faq details p{padding:0 20px 18px;color:var(--muted);max-width:68ch}
 
-/* floating buttons on phones: Diet charts (left), Call and Book on WhatsApp (right). 12 Nov 2026 */
 .fab{display:none}
+/* one slim bar on phones: Call · WhatsApp · Clinics (18 Dec 2026, replaces the floating Diet charts / Call / Book buttons, which covered text) */
 @media (max-width:760px){
-  .fabs{display:flex;align-items:center;gap:8px;position:fixed;left:12px;right:12px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:20;pointer-events:none;transition:opacity .2s}
-  .fab{display:flex;align-items:center;gap:8px;pointer-events:auto;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:700;padding:13px 18px;border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.22);white-space:nowrap}
-  .fab svg{width:20px;height:20px;flex:none}
-  .fab-call{margin-left:auto;padding:0;width:50px;height:50px;justify-content:center;background:var(--surface);color:var(--accent);border:1.5px solid var(--accent)}
-  .fab-call svg{width:22px;height:22px}
-  .fab-diet{order:-1;background:var(--surface);color:var(--accent);border:1.5px solid var(--accent);padding:12px 16px}
-  .fabs.at-top .fab:not(.fab-diet){opacity:0;visibility:hidden}
-  footer{padding-bottom:110px}
+  .fabs{display:grid;grid-template-columns:1fr 1.35fr 1fr;gap:6px;position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--surface);border-top:1px solid var(--line);
+        padding:6px 10px calc(6px + env(safe-area-inset-bottom,0px));box-shadow:0 -4px 16px rgba(0,0,0,.08);transition:transform .2s}
+  .fab{display:flex;align-items:center;justify-content:center;gap:6px;min-height:44px;border-radius:12px;text-decoration:none;font-weight:700;font-size:.95rem;
+       color:var(--accent);background:transparent;border:1.5px solid var(--line);white-space:nowrap}
+  .fab svg{width:18px;height:18px;flex:none}
+  .fab-wa{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+  .fabs.at-top{transform:translateY(110%)}
+  body{padding-bottom:64px}
 }
-@media (max-width:350px){.fab-diet span{display:none}.fab-diet{padding:12px}}
+@media (max-width:340px){.fab{font-size:.85rem;gap:4px}}
 
 /* procedures */
 .il-fill{fill:var(--organ);stroke:var(--organ-line);stroke-width:1.5}
@@ -720,7 +722,9 @@ footer .wrap{display:grid;gap:10px}
           <span>DrNB गैस्ट्रोएंटेरोलॉजी, मेदांता</span>
           <span>ऑल-इंडिया गोल्ड मेडल</span>
           <span>EUS और ERCP में एडवांस्ड फ़ेलोशिप</span>
+          <span>एसोसिएट कंसल्टेंट, अपोलो हॉस्पिटल्स</span>
         </div>
+        <p class="hero-where"><b>परामर्श:</b> आर्क्योरा क्लिनिक, सेक्टर 51 · अपोलो क्लिनिक, सेक्टर 52 · अपोलो हॉस्पिटल्स, गोल्फ़ कोर्स रोड<br><span class="open-now" id="openNow2"></span></p>
         <a class="trk" id="trkCard" href="tools/gut-tracker/"><span class="trk-art"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="40" width="38" height="2.5" rx="1.2" fill="rgba(255,255,255,.6)"/><rect class="trk-bar" style="animation-delay:0s" x="5" y="17" width="6" height="22" rx="3" fill="#fff"/><rect class="trk-bar" style="animation-delay:0.08s" x="13" y="27" width="6" height="12" rx="3" fill="#fff"/><rect class="trk-bar" style="animation-delay:0.16s" x="21" y="13" width="6" height="26" rx="3" fill="#fff"/><rect class="trk-bar" style="animation-delay:0.24s" x="29" y="23" width="6" height="16" rx="3" fill="#fff"/><rect class="trk-bar" style="animation-delay:0.32s" x="37" y="9" width="6" height="30" rx="3" fill="#F3C66B"/><path d="M6 30 L16 22 L24 27 L32 15 L42 10" fill="none" stroke="#F3C66B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/></svg></span><span class="trk-k"><span class="trk-new">नया</span>निजी · मुफ़्त</span><span class="trk-q">अपने पेट की सेहत ट्रैक करें<small>मल की आदत, लक्षण और खाने के ट्रिगर, हफ़्ते के ग्राफ़ और डॉक्टर के लिए रिपोर्ट के साथ। सब आपके फ़ोन पर ही रहता है।</small></span><span class="trk-go">ट्रैक करना शुरू करें →</span></a><div class="hooks" id="hooks"><a class="hook hook-diet" href="diet-charts/"><span class="hook-art"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="23" fill="#fff" stroke="#97B6AF" stroke-width="2"/><path d="M32 32 L32 12 A20 20 0 0 1 49.3 42 Z" fill="#E7B54A"/><path d="M32 32 L49.3 42 A20 20 0 0 1 14.7 42 Z" fill="#4E7A2E"/><path d="M32 32 L14.7 42 A20 20 0 0 1 32 12 Z" fill="#D8562A"/><circle cx="32" cy="32" r="7" fill="#fff"/></svg></span><span class="hook-k">डाइट चार्ट</span><span class="hook-q">फैटी लिवर, एसिडिटी या IBS में क्या खाएँ?</span><span class="hook-go">डाइट चार्ट देखें →</span></a><a class="hook hook-myth" id="mbTeaser" href="#myths" hidden></a><a class="hook hook-fibre" id="fbTeaser" href="#fibre"></a><a class="hook hook-food" id="fodTeaser" href="#food" hidden></a><a class="hook hook-stool" id="scTeaser" href="tools/stool-check/" hidden></a></div>
       </div>
       <figure class="portrait">
@@ -1037,11 +1041,10 @@ footer .wrap{display:grid;gap:10px}
   </section>
 </main>
 
-<nav class="fabs at-top" id="fabs" aria-label="तुरंत करें"><a class="fab fab-call" href="tel:+919667104882" aria-label="क्लिनिक को कॉल करें" data-ev="call-float"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.2 15.2 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" fill="currentColor"/></svg></a><a class="fab" id="waFab" href="https://wa.me/919667104882" target="_blank" rel="noopener" aria-label="WhatsApp पर अपॉइंटमेंट लें" data-ev="wa-float">
+<nav class="fabs at-top" id="fabs" aria-label="तुरंत करें"><a class="fab fab-call" href="tel:+919667104882" aria-label="क्लिनिक को कॉल करें" data-ev="call-float"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.2 15.2 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" fill="currentColor"/></svg><span>कॉल करें</span></a><a class="fab fab-wa" id="waFab" href="https://wa.me/919667104882" target="_blank" rel="noopener" aria-label="WhatsApp पर अपॉइंटमेंट लें" data-ev="wa-float">
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z"/></svg>
-  अपॉइंटमेंट
-</a>
-<a class="fab fab-diet" href="diet-charts/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><path d="M2 3v6M4 3v18M6 3v6M2 9h4M20 3c-1.5 1-2 3-2 6h2v12"/></svg><span>डाइट चार्ट</span></a></nav>
+  <span>WhatsApp</span>
+</a><a class="fab fab-clinics" href="#visit" aria-label="क्लिनिक का समय और रास्ता" data-ev="clinics-float"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>क्लिनिक</span></a></nav>
 
 <footer>
   <div class="wrap">
@@ -1230,10 +1233,10 @@ const CSLUG=["acidity-reflux-gerd","h-pylori-gastritis-ulcer","swallowing-diffic
 const PSLUG=["upper-gi-endoscopy","colonoscopy","endoscopic-ultrasound-eus","ercp","variceal-banding-evl","polyp-removal-emr","gi-bleeding-treatment","peg-feeding-tube","dilatation-stenting","answers/capsule-endoscopy"];
 
 /* symptoms */
-const BOOK={hello:"नमस्ते डॉ. लोचब, मुझे अपॉइंटमेंट लेना है",about:", इस बारे में: ",when:"मेरे लिए सही समय: ",src:"(drlochab.com से)",
+const BOOK={hello:"नमस्ते डॉ. लोचब, मुझे अपॉइंटमेंट लेना है",about:", इस बारे में: ",when:"मेरे लिए सही समय: ",src:"(drlochab.com से)",clinic:"क्लिनिक (आर्क्योरा / अपोलो क्लिनिक / अपोलो हॉस्पिटल्स): ",
  reasons:["एसिडिटी या गैस्ट्राइटिस","फैटी लिवर या लिवर रिपोर्ट","पीलिया या हेपेटाइटिस","गैस, पेट फूलना या IBS","कब्ज़ या दस्त","एंडोस्कोपी या कोलोनोस्कोपी","EUS या ERCP","पित्ताशय या पैंक्रियास","रिपोर्ट दिखानी है"],
  times:["अपोलो हॉस्पिटल्स, मंगल/गुरु/शनि शाम 4–6", "अपोलो क्लिनिक, सोम/बुध/शुक्र शाम", "आर्क्योरा, मंगल/गुरु/शनि शाम", "वीडियो कंसल्टेशन"]};
-const waText=(reason,time)=>"https://wa.me/919667104882?text="+encodeURIComponent(BOOK.hello+(reason?BOOK.about+reason:"")+"."+(time?"\n"+BOOK.when+time+".":"")+"\n"+BOOK.src);
+const waText=(reason,time)=>"https://wa.me/919667104882?text="+encodeURIComponent(BOOK.hello+(reason?BOOK.about+reason:"")+"."+(time?"\n"+BOOK.when+time+".":"")+(BOOK.clinic&&!/Arcura|Apollo|आर्क्योरा|अपोलो/.test(time||"")?"\n"+BOOK.clinic:"")+"\n"+BOOK.src);
 const SYMBOOK={book:"इसके लिए अपॉइंटमेंट लें",wa:"WhatsApp",urgent:"एम्बुलेंस के लिए 112 पर कॉल करें",urgentNote:"अपॉइंटमेंट का इंतज़ार न करें। सबसे पास के इमरजेंसी विभाग में जाएँ।"};
 const symList=document.getElementById("symList"), symResult=document.getElementById("symResult");
 symList.innerHTML="";  /* drop the static fallback list */
@@ -1588,7 +1591,8 @@ copyBtn("copyAddr","Arcura Clinic, M2K Corporate Park & Shopping Plaza, 14, Mayf
 const OPENTXT={open:t=>`अभी खुला है · ${t} तक`,today:t=>`आज ${t} से`,next:(d,t)=>`अगला क्लिनिक: ${d}, ${t}`,t:{"16": "शाम 4 बजे", "18": "शाम 6 बजे", "18.5": "शाम 6:30 बजे", "20": "रात 8 बजे"},days:["रविवार", "सोमवार", "मंगलवार", "बुधवार", "गुरुवार", "शुक्रवार", "शनिवार"],tom:"कल"};
 const SESS=[{"p": "अपोलो हॉस्पिटल्स, गोल्फ़ कोर्स रोड", "d": [2, 4, 6], "a": 16, "b": 18}, {"p": "आर्क्योरा, सेक्टर 51", "d": [2, 4, 6], "a": 18.5, "b": 20}, {"p": "अपोलो क्लिनिक, सेक्टर 52", "d": [1, 3, 5], "a": 18, "b": 20}];
 (function(){
-  const el=document.getElementById("openNow"); if(!el)return;
+  const els=["openNow","openNow2"].map(i=>document.getElementById(i)).filter(Boolean); if(!els.length)return;
+  const el={set textContent(v){els.forEach(x=>x.textContent=v)},classList:{add:c=>els.forEach(x=>x.classList.add(c))}};
   const now=new Date(Date.now()+(330+new Date().getTimezoneOffset())*6e4), d=now.getDay(), h=now.getHours()+now.getMinutes()/60;
   const on=day=>SESS.filter(s=>s.d.includes(day)).sort((x,y)=>x.a-y.a);
   const cur=on(d).find(s=>h>=s.a&&h<s.b);

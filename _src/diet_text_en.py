@@ -211,7 +211,7 @@ PAGES = {
   doc="See a doctor if constipation is new after 45, lasts more than 3 weeks despite these changes, or comes with blood in the stool, weight loss, severe pain or vomiting."),
 
  "gallstones": dict(name="Gallstones",
-  h1="Gallstone diet chart: what to eat and avoid", title="Gallstone diet chart (Indian) | Dr. Kshitij Lochab",
+  h1="Gallstone diet chart: what to eat and avoid", title="Gallstone diet chart (Indian): foods to eat and avoid",
   desc="Indian diet chart for gallstones: regular meals, avoiding the large fatty meals that trigger pain, slow weight loss, a sample day, and a daily food diary.",
   blurb="Regular meals and moderate fat to prevent painful attacks.",
   lead="Diet cannot dissolve gallstones, but it can reduce painful attacks. Large, fatty or fried meals are the commonest trigger, and long gaps without food or crash diets can form new stones. If stones cause repeated pain, the long-term answer is usually removal of the gallbladder.",
@@ -302,7 +302,7 @@ PAGES = {
   doc="See a doctor within a day or two for any jaundice. Go urgently for confusion, drowsiness, bleeding or high fever with chills, or if you are pregnant."),
 
  "pancreatitis": dict(name="Pancreatitis",
-  h1="Pancreatitis diet chart: after an attack and long-term", title="Pancreatitis diet chart (Indian) | Dr. Kshitij Lochab",
+  h1="Pancreatitis diet chart: after an attack and long-term", title="Pancreatitis diet chart (Indian): what to eat after an attack",
   desc="Indian diet chart for pancreatitis: small, lower-fat meals after an attack, normal fat with enzymes in chronic pancreatitis, no alcohol, diabetes care, and a food diary.",
   blurb="Lighter meals after an attack; enough calories and protein long-term.",
   lead="Diet after pancreatitis depends on the stage. In the first few weeks after an acute attack, small, lighter, lower-fat meals are easier on the pancreas. In chronic pancreatitis, the aim is enough calories and protein; fat is not cut drastically, because enzyme capsules help digest it. In both, alcohol and smoking must stop for good.",

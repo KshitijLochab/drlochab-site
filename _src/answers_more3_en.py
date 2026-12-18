@@ -96,8 +96,8 @@ MORE = [
      "Surgery (keyhole repair with a wrap around the food pipe) is considered for reflux that does not respond to medicines, for large hernias causing symptoms, or for complications."]),
    ("When it is urgent", ["Sudden severe chest or upper belly pain with retching, inability to swallow or vomiting can mean a large hernia has twisted. This is an emergency. Chest pain with sweating or breathlessness should always be treated as a possible heart attack first."]),
   ]),
- dict(slug="burping-and-hiccups", q="Why do I burp so much, and when are hiccups a concern?", cond=0,
-  desc="Frequent burping and hiccups: common causes such as swallowed air, fizzy drinks and reflux, simple fixes, and when burping or long-lasting hiccups need a doctor. Dr. Kshitij Lochab, Gurugram.",
+ dict(slug="burping-and-hiccups", q="Why do I burp so much, and when are hiccups a concern?", cond=0, seo="Burping and hiccups together: causes, quick fixes, when to worry",
+  desc="Burping and hiccups together: swallowed air, fizzy drinks and reflux are the usual causes. Quick fixes, and when hiccups need a doctor.",
   short="Burping is usually swallowed air coming back up, from eating fast, talking while eating, fizzy drinks or a habit of gulping air. Hiccups are sudden spasms of the diaphragm that usually stop on their own within minutes. Burping with weight loss or difficulty swallowing, or hiccups lasting more than two days, should be checked.",
   sections=[
    ("Common causes of burping", ["- Eating fast, talking while eating, chewing gum and fizzy drinks","- A habit of swallowing air just below the throat, often without noticing, especially when anxious","- Acidity, reflux and indigestion","- Sometimes H. pylori infection or slow stomach emptying"]),
