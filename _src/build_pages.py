@@ -32,6 +32,10 @@ ANSWER_DIET = {"diet-in-jaundice": "jaundice-hepatitis", "is-fatty-liver-reversi
 ANSWER_SEE = {
  "weight-loss-injections-and-gut": ("glp-1-medicines-who-should-take-them", "Who should take these medicines, and who should not", "ये दवाएँ किसे लेनी चाहिए, और किसे नहीं"),
  "glp-1-medicines-who-should-take-them": ("weight-loss-injections-and-gut", "Stomach side effects and how to manage them", "पेट के साइड इफ़ेक्ट और उनसे कैसे निपटें"),
+ # 12 Dec 2026: iron and B12 pages point to each other; blood in stool points to the iron page (playbook v5 directive)
+ "blood-in-stool-always-piles": ("low-haemoglobin-iron-deficiency-gut", "Low haemoglobin too? When the gut is the cause", "हीमोग्लोबिन भी कम है? जब वजह पेट या आँत में हो"),
+ "low-haemoglobin-iron-deficiency-gut": ("vitamin-b12-deficiency-gut-causes", "Low vitamin B12: the other common deficiency", "विटामिन B12 की कमी: दूसरी आम कमी"),
+ "vitamin-b12-deficiency-gut-causes": ("low-haemoglobin-iron-deficiency-gut", "Low iron too? When the gut is the cause", "आयरन भी कम है? जब वजह पेट या आँत में हो"),
 }
 WA_CHANNEL = ""
 # 12 Nov 2026: privacy-friendly visit counter (GoatCounter), asked for by Dr. Lochab so he can tell "nobody visits" from

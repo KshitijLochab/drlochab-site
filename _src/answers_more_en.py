@@ -296,6 +296,21 @@ MORE = [
    ("Warning signs: see a doctor the same day", ["- Severe pain, or pain that keeps getting worse over a few hours","- Fever, shivering or repeated vomiting with the pain","- Blood in the stool, black stools, or blood in the urine","- A hard, swollen belly, or not passing stool or wind","- Pain in pregnancy, or with a missed period","- Pain with weight loss, or a change in bowel habit lasting more than 3 to 4 weeks",
      "Children under 12 with belly pain should be seen by their paediatrician. Severe pain with fainting, or chest, arm or jaw pain with sweating or breathlessness, is an emergency: call 112 or go to the nearest emergency department."]),
   ]),
+ dict(slug="vitamin-b12-deficiency-gut-causes", q="Low vitamin B12: when is the stomach or gut the cause?", seo="Vitamin B12 deficiency: symptoms, gut causes and tests", cond=1, proc=0,
+  updated=("2026-12-12", "12 December 2026", "12 दिसंबर 2026"),
+  desc="Low vitamin B12 (B12 ki kami): symptoms, why vegetarians and people on acidity or diabetes medicines are at risk, gut causes, tests and treatment.",
+  short="Vitamin B12 comes almost only from milk, curd, paneer, eggs, fish and meat, so low B12 is very common in India, especially in vegetarians. But the stomach and small intestine must also work well to absorb it, so low B12 can come from autoimmune gastritis, years of acidity or diabetes medicines, celiac disease or Crohn's disease. Tingling in the hands and feet, tiredness or anaemia with low B12 needs treatment soon, and if it keeps coming back, a doctor should look for the cause.",
+  sections=[
+   ("How the body absorbs B12", ["B12 in food is bound to protein. Stomach acid sets it free, and the stomach lining makes a protein called intrinsic factor that carries it to the last part of the small intestine (the ileum), where it is absorbed. The liver stores several years' worth, so a deficiency builds up slowly and symptoms may appear only after years.",
+     "A break anywhere in this chain, from too little in the diet to a stomach that makes too little acid or intrinsic factor, or a damaged ileum, can lead to low B12."]),
+   ("Common causes, in the diet and in the gut", ["- Too little in the diet: vegetarian or vegan food with little milk or curd, the most common cause in India","- Autoimmune (atrophic) gastritis, which causes pernicious anaemia: the body's immune system damages the stomach lining, so it makes too little acid and intrinsic factor, and food alone cannot correct the B12","- Long-term medicines: acidity tablets (proton pump inhibitors such as pantoprazole, and H2 blockers) taken for years, and metformin for diabetes","- H. pylori infection of the stomach","- Celiac disease, Crohn's disease of the ileum, or surgery that removed the ileum","- Stomach surgery, including weight-loss (bariatric) surgery","- Overgrowth of bacteria in the small intestine, chronic pancreatitis and heavy alcohol use",
+     "Many people have more than one cause, for example a vegetarian diet together with years of metformin or acidity tablets."]),
+   ("Symptoms to look out for", ["- Tiredness, weakness, breathlessness and pale skin from anaemia","- Tingling, numbness or burning in the hands and feet","- Unsteady walking, especially in the dark","- A sore, smooth, red tongue and mouth ulcers","- Poor memory, low mood or irritability","- Darkening of the skin over the knuckles",
+     "Nerve damage from low B12 can become permanent if it is left untreated for long, so these symptoms deserve a blood test even when haemoglobin is normal. Children under 12 should be seen by their paediatrician. Numbness spreading up the legs, difficulty walking or confusion needs a doctor soon; chest pain with breathlessness, or fainting, is an emergency: call 112 or go to the nearest emergency department."]),
+   ("Tests your doctor may advise", ["A complete blood count often shows large red blood cells, and a serum vitamin B12 level confirms the deficiency; when the result is borderline, a homocysteine or methylmalonic acid test helps. Folate and iron are usually checked at the same time. If the diet does not explain it, or B12 falls again after treatment, your doctor may test for antibodies to intrinsic factor or to the stomach lining (for autoimmune gastritis), a celiac blood test (tTG IgA) and an H. pylori test. An upper GI endoscopy with small biopsies from the stomach and duodenum confirms autoimmune gastritis or celiac disease. Dr. Lochab performs endoscopy himself at Apollo Hospitals, Golf Course Road; consultations are also held at Arcura Clinic, Sector 51, and Apollo Clinic, Sector 52."]),
+   ("Treatment", ["- B12 by mouth or by injection, as your doctor advises. Injections are usually used first when the deficiency is severe, when there are nerve symptoms, or when the gut cannot absorb it","- Treat the cause: more B12-rich or fortified foods, a review of long-term acidity tablets, H. pylori treatment, a gluten-free diet for celiac disease","- People with autoimmune gastritis usually need B12 for life. An endoscopy is advised at diagnosis, and repeat checks as your doctor advises, because the risk of some stomach growths is slightly higher","- Do not stop metformin or acidity tablets on your own: ask your doctor whether a B12 test or a change is needed",
+     "Do not treat anaemia with folic acid alone before B12 is checked: it can correct the blood count while nerve damage from low B12 goes on. Energy often improves within weeks; tingling may take months, and long-standing nerve damage may not fully recover."]),
+  ]),
 ]
 
 # Extra links from condition pages to these answers (index into CONDS -> slugs), merged in seo_en.py.
@@ -307,10 +322,10 @@ COND_LINKS = {
  12: ["piles-fissure-fistula", "pain-in-left-side-of-abdomen"],
  10: ["celiac-disease", "lactose-intolerance", "undigested-food-in-stool", "low-haemoglobin-iron-deficiency-gut", "pain-in-left-side-of-abdomen"],
  8: ["undigested-food-in-stool", "pain-in-left-side-of-abdomen"],
- 1: ["stomach-cancer-warning-signs", "stomach-infection-gastroenteritis", "indigestion-heaviness-after-meals", "loss-of-appetite", "nausea-and-vomiting", "low-haemoglobin-iron-deficiency-gut"],
+ 1: ["stomach-cancer-warning-signs", "stomach-infection-gastroenteritis", "indigestion-heaviness-after-meals", "loss-of-appetite", "nausea-and-vomiting", "low-haemoglobin-iron-deficiency-gut", "vitamin-b12-deficiency-gut-causes"],
  0: ["indigestion-heaviness-after-meals", "nausea-and-vomiting"],
  7: ["pain-under-right-ribs"],
  2: ["achalasia"],
- 11: ["capsule-endoscopy", "stool-tests"],
+ 11: ["capsule-endoscopy", "stool-tests", "vitamin-b12-deficiency-gut-causes"],
  13: ["stool-tests", "piles-fissure-fistula", "low-haemoglobin-iron-deficiency-gut"],
 }
