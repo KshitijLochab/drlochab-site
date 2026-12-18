@@ -184,3 +184,5 @@ Audit of all 219 pages (script errors, failed requests, overflow at 320/360/1280
 
 ### 12 Dec 2026: procedure "Read next" lists
 - `seo_en.PROCS[...]["answer"]` may be a list of answer slugs: the endoscopy, colonoscopy, EUS and ERCP pages now list 4 related answers each. `build_pages.ANSWER_SEE` also links blood in stool → low haemoglobin, and the iron and B12 pages to each other.
+### 15 Dec 2026: Practo and Apollo 24|7 profiles
+- At his request: Practo (https://www.practo.com/gurgaon/doctor/kshitij-lochab-gastroenterologist, Arcura Clinic: clinic visit and video consult) and Apollo 24|7 (https://www.apollo247.com/doctors/dr-kshitij-lochab-4c5e52b2-7d9a-4bca-b660-e7fae7a2dea0, Apollo Clinic, Sector 52: clinic visit and online consult) are linked from every page footer, "Find me online" on the About page, the Gurgaon page buttons (EN + HI), sameAs on the Physician and Person structured data, and llms.txt. Constants: `build_pages.PRACTO` / `APOLLO247`, `local_pages.PRACTO` / `APOLLO247`. Tracking parameters are stripped from both links. Apollo Hospitals' own Practo listing for him can be added the same way once it is live.
