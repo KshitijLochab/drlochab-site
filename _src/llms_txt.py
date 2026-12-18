@@ -7,7 +7,7 @@ import html, os, re
 import clinics
 
 SITE = "https://drlochab.com"
-GROUPS = [("about-dr-kshitij-lochab", "About"), ("gastroenterologist-in-gurgaon", "About"), ("conditions", "Conditions"),
+GROUPS = [("about-dr-kshitij-lochab", "About"), ("gastroenterologist-in-gurgaon", "About"), ("your-first-visit", "About"), ("for-doctors", "About"), ("conditions", "Conditions"),
           ("procedures", "Procedures and tests"), ("answers", "Answers to common questions"), ("guides", "Guides"),
           ("diet-charts", "Indian diet charts"), ("tools", "Free tools (data stays on the user's device)")]
 

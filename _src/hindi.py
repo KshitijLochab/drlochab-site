@@ -138,7 +138,11 @@ PAIRS = [
   '<p><a href="https://share.google/9ZndZsg6NHVxeQfYl" target="_blank" rel="noopener" style="color:var(--warm-on-ink)">Google बिज़नेस प्रोफ़ाइल</a>: रास्ता, फ़ोटो और रिव्यू।</p>'),
  ('aria-label="Book a visit on WhatsApp"', 'aria-label="WhatsApp पर अपॉइंटमेंट लें"'),
  ('<nav class="fabs at-top" id="fabs" aria-label="Quick actions">', '<nav class="fabs at-top" id="fabs" aria-label="तुरंत करें">'),
- ('</svg>\n  Book\n</a>', '</svg>\n  अपॉइंटमेंट\n</a>'),
+ ('</svg>\n  <span>WhatsApp</span>\n</a><a class="fab fab-clinics" href="#visit" aria-label="Clinic timings and directions" data-ev="clinics-float">', '</svg>\n  <span>WhatsApp</span>\n</a><a class="fab fab-clinics" href="#visit" aria-label="क्लिनिक का समय और रास्ता" data-ev="clinics-float">'),
+ ('<span>Clinics</span></a></nav>', '<span>क्लिनिक</span></a></nav>'),
+ ('</svg><span>Call</span></a><a class="fab fab-wa" id="waFab"', '</svg><span>कॉल करें</span></a><a class="fab fab-wa" id="waFab"'),
+ ('<span>Associate Consultant, Apollo Hospitals</span>', '<span>एसोसिएट कंसल्टेंट, अपोलो हॉस्पिटल्स</span>'),
+ ('<p class="hero-where"><b>Consults at</b> Arcura Clinic, Sector 51 · Apollo Clinic, Sector 52 · Apollo Hospitals, Golf Course Road<br>', '<p class="hero-where"><b>परामर्श:</b> आर्क्योरा क्लिनिक, सेक्टर 51 · अपोलो क्लिनिक, सेक्टर 52 · अपोलो हॉस्पिटल्स, गोल्फ़ कोर्स रोड<br>'),
 
  # footer
  ('<p>This website is for general health education. It does not replace a consultation with a doctor, and nothing here is a diagnosis or treatment plan for any individual.</p>',
@@ -186,8 +190,8 @@ PAIRS = [
  ('aria-label="Call the clinic"', 'aria-label="क्लिनिक को कॉल करें"'),
  ('<p class="reason-lbl">What is the visit about? <span>Optional</span></p>', '<p class="reason-lbl">किस बारे में दिखाना है? <span>चाहें तो चुनें</span></p>'),
  ('<p class="reason-lbl">When suits you? <span>Optional</span></p>', '<p class="reason-lbl">कब आना ठीक रहेगा? <span>चाहें तो चुनें</span></p>'),
- ('const BOOK={hello:"Hello Dr. Lochab, I would like to book a consultation",about:" about: ",when:"Preferred time: ",src:"(Found you on drlochab.com)",',
-  'const BOOK={hello:"नमस्ते डॉ. लोचब, मुझे अपॉइंटमेंट लेना है",about:", इस बारे में: ",when:"मेरे लिए सही समय: ",src:"(drlochab.com से)",'),
+ ('const BOOK={hello:"Hello Dr. Lochab, I would like to book a consultation",about:" about: ",when:"Preferred time: ",src:"(Found you on drlochab.com)",clinic:"Preferred clinic (Arcura / Apollo Clinic / Apollo Hospitals): ",',
+  'const BOOK={hello:"नमस्ते डॉ. लोचब, मुझे अपॉइंटमेंट लेना है",about:", इस बारे में: ",when:"मेरे लिए सही समय: ",src:"(drlochab.com से)",clinic:"क्लिनिक (आर्क्योरा / अपोलो क्लिनिक / अपोलो हॉस्पिटल्स): ",'),
  (' reasons:["Acidity or gastritis","Fatty liver or liver report","Jaundice or hepatitis","Gas, bloating or IBS","Constipation or loose motions","Endoscopy or colonoscopy","EUS or ERCP","Gallbladder or pancreas","Review of reports"],',
   ' reasons:["एसिडिटी या गैस्ट्राइटिस","फैटी लिवर या लिवर रिपोर्ट","पीलिया या हेपेटाइटिस","गैस, पेट फूलना या IBS","कब्ज़ या दस्त","एंडोस्कोपी या कोलोनोस्कोपी","EUS या ERCP","पित्ताशय या पैंक्रियास","रिपोर्ट दिखानी है"],'),
  ('<span class="hook-k">Diet charts</span><span class="hook-q">What should I eat with fatty liver, acidity or IBS?</span><span class="hook-go">See diet charts →</span>',

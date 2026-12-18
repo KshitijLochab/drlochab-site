@@ -43,12 +43,12 @@ PAGES = {
     "en": dict(
         lang="en", url="https://drlochab.com/", up="",
         title="Dr. Kshitij Lochab | Gastroenterologist in Gurgaon (Gurugram)",
-        desc=("Gastroenterologist in Gurgaon (Gurugram) at Arcura Clinic, Sector 51. Simple guides to acidity, fatty liver, IBS and jaundice, plus Indian diet charts."),
+        desc=("Gastroenterologist in Gurgaon: Arcura Clinic (Sector 51), Apollo Clinic (Sector 52) and Apollo Hospitals. Guides to acidity, fatty liver and jaundice."),
         og="Clear answers about your stomach, liver and digestion, with a new gut-health tip every day."),
     "hi": dict(
         lang="hi", url="https://drlochab.com/hi/", up="../",
         title="डॉ. क्षितिज लोचब | गुड़गाँव में पेट और लिवर रोग विशेषज्ञ",
-        desc=("गुड़गाँव (गुरुग्राम) में गैस्ट्रोएंटेरोलॉजिस्ट, आर्क्योरा क्लिनिक, सेक्टर 51। एसिडिटी, फैटी लिवर, पीलिया और IBS की आसान जानकारी और डाइट चार्ट।"),
+        desc=("गुड़गाँव में गैस्ट्रोएंटेरोलॉजिस्ट: आर्क्योरा क्लिनिक (सेक्टर 51), अपोलो क्लिनिक (सेक्टर 52) और अपोलो हॉस्पिटल्स। एसिडिटी, फैटी लिवर और पीलिया की आसान जानकारी।"),
         og="पेट, लिवर और पाचन से जुड़े सवालों के सीधे जवाब, और हर दिन सेहत की एक नई सलाह।"),
 }
 
@@ -236,7 +236,7 @@ def link_lists(lang):
             "<!--CLINIC2-->": clinics.home_block(lang), "<!--CLINIC3-->": clinics.home_block3(lang),
             "<!--PREP_LINKS-->": __import__("prep_guides").home_links(lang),
             "<!--DIET_TAB-->": diet_tab(lang),
-            "<!--DIET_FAB-->": build_pages.diet_fab(lang, "diet-charts/"),
+            "<!--DIET_FAB-->": "",   # 18 Dec 2026: the phone bar is Call · WhatsApp · Clinics
             "<!--HUB-->": hub.hub_html(lang, hub.page_data(src[src.index("const ORGANS="):src.index("const esc=")] if lang == "en" else hindi.DATA_JS))}
 
 for key, p in PAGES.items():

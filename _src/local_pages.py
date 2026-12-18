@@ -35,12 +35,12 @@ EN = dict(
  local=dict(slug="gastroenterologist-in-gurgaon",
   title="Gastroenterologist in Gurgaon (Gurugram) | Dr. Kshitij Lochab",
   h1="Gastroenterologist in Gurgaon: Dr. Kshitij Lochab",
-  eyebrow="Gurgaon (Gurugram) · Sector 51",
-  desc="Consult Dr. Kshitij Lochab, gastroenterologist and therapeutic endoscopist in Gurgaon (Gurugram), at Arcura Clinic, Sector 51: timings, address, conditions treated, endoscopy, EUS and ERCP.",
+  eyebrow="Gurgaon (Gurugram) · Sector 51 · Sector 52 · Golf Course Road",
+  desc="Dr. Kshitij Lochab, gastroenterologist in Gurgaon: timings and directions for Arcura Clinic (Sector 51), Apollo Clinic (Sector 52) and Apollo Hospitals.",
   lead="Dr. Kshitij Lochab is a consultant gastroenterologist and therapeutic endoscopist in Gurgaon (Gurugram). He treats problems of the food pipe, stomach, intestines, liver, gallbladder and pancreas in adults and teenagers aged 12 and above, in English and Hindi. People most often come for acidity and heartburn, gas and bloating, constipation or loose motions, fatty liver, jaundice, and for endoscopy, colonoscopy, EUS or ERCP.",
   clinic_h="Clinic and timings",
   clinic=["Arcura Clinic, M2K Corporate Park & Shopping Plaza, 14, Mayfield Garden, Sector 51, Gurugram (Gurgaon), Haryana 122003. Near Sohna Road and Nirvana Country.",
-          "Apollo Hospitals, Golf Course Road, Gurugram: Tuesday, Thursday and Saturday, 4 pm to 6 pm. Urgent daytime consultations are at Apollo Hospitals only."],
+          ],
   hours_h="Arcura Clinic hours", hours=__import__("clinics").ARCURA["en"]["hours"],
   book="Appointments and video consultations: call or WhatsApp +91 96671 04882.", wa="Book on WhatsApp", dir="Get directions",
   treat_h="Conditions treated", proc_h="Endoscopy and procedures",
@@ -96,12 +96,12 @@ HI = dict(
  local=dict(
   title="गुड़गाँव (गुरुग्राम) में गैस्ट्रोएंटेरोलॉजिस्ट | डॉ. क्षितिज लोचब",
   h1="गुड़गाँव में पेट और लिवर रोग विशेषज्ञ: डॉ. क्षितिज लोचब",
-  eyebrow="गुड़गाँव (गुरुग्राम) · सेक्टर 51",
-  desc="गुड़गाँव (गुरुग्राम) में गैस्ट्रोएंटेरोलॉजिस्ट डॉ. क्षितिज लोचब से आर्क्योरा क्लिनिक, सेक्टर 51 में मिलें: समय, पता, किन बीमारियों का इलाज, एंडोस्कोपी, EUS और ERCP।",
+  eyebrow="गुड़गाँव (गुरुग्राम) · सेक्टर 51 · सेक्टर 52 · गोल्फ़ कोर्स रोड",
+  desc="गुड़गाँव में गैस्ट्रोएंटेरोलॉजिस्ट डॉ. क्षितिज लोचब: आर्क्योरा क्लिनिक (सेक्टर 51), अपोलो क्लिनिक (सेक्टर 52) और अपोलो हॉस्पिटल्स का समय और रास्ता।",
   lead="डॉ. क्षितिज लोचब गुड़गाँव (गुरुग्राम) में कंसल्टेंट गैस्ट्रोएंटेरोलॉजिस्ट और थेराप्यूटिक एंडोस्कोपिस्ट हैं। वे खाने की नली, पेट, आँतों, लिवर, पित्ताशय और पैंक्रियास की बीमारियों का इलाज करते हैं, बड़ों और 12 साल से बड़े किशोरों का, हिंदी और अंग्रेज़ी में। लोग सबसे ज़्यादा एसिडिटी और सीने में जलन, गैस और पेट फूलना, कब्ज़ या दस्त, फैटी लिवर, पीलिया, और एंडोस्कोपी, कोलोनोस्कोपी, EUS या ERCP के लिए आते हैं।",
   clinic_h="क्लिनिक और समय",
   clinic=["आर्क्योरा क्लिनिक, M2K कॉर्पोरेट पार्क एंड शॉपिंग प्लाज़ा, 14, मेफ़ील्ड गार्डन, सेक्टर 51, गुरुग्राम (गुड़गाँव), हरियाणा 122003। सोहना रोड और निर्वाणा कंट्री के पास।",
-          "अपोलो हॉस्पिटल्स, गोल्फ़ कोर्स रोड, गुरुग्राम: मंगलवार, गुरुवार और शनिवार, शाम 4 से 6 बजे। दिन में अर्जेंट परामर्श सिर्फ़ अपोलो हॉस्पिटल्स में।"],
+          ],
   hours_h="आर्क्योरा क्लिनिक का समय", hours=__import__("clinics").ARCURA["hi"]["hours"],
   book="अपॉइंटमेंट और वीडियो परामर्श: +91 96671 04882 पर कॉल या WhatsApp करें।", wa="WhatsApp पर अपॉइंटमेंट", dir="रास्ता देखें",
   treat_h="किन बीमारियों का इलाज", proc_h="एंडोस्कोपी और प्रोसीजर",
@@ -169,9 +169,10 @@ CSS = """
 .lp-tl b{color:var(--accent)}
 .lp-head{display:grid;grid-template-columns:160px 1fr;gap:22px;align-items:center;margin:8px 0 18px}
 .lp-head img{width:160px;height:200px;object-fit:cover;border-radius:18px}
+.lp-sess{list-style:none;padding:0;margin:10px 0 0;font-size:.92rem;color:var(--muted)}.lp-sess li{margin:4px 0}.lp-sess b{color:var(--ink)}
 .lp-role{font-size:1.05rem;color:var(--muted);margin:0}
 .lp-tags{display:flex;flex-wrap:wrap;gap:8px}.lp-tags span{background:var(--accent-soft);border-radius:999px;padding:6px 12px;font-size:.9rem}
-@media (max-width:560px){.lp-head{grid-template-columns:110px 1fr}.lp-head img{width:110px;height:138px}}
+@media (max-width:560px){.lp-head{grid-template-columns:110px 1fr}.lp-head img{width:110px;height:138px}.lp-sess{display:none}}
 """
 
 ONLINE = {"en": ("Find me online", "Instagram @drlochab: gut-health tips", "LinkedIn", "Profile on Arcura Clinic", "Google Business Profile and reviews", "Profile on Apollo Hospitals",
@@ -204,12 +205,13 @@ def render(lang, bp, kind, conds, procs):
                 + sec(X["treat_h"], bp.links(conds))
                 + sec(X["proc_h"], f'<p>{e(X["proc_p"])}</p>' + bp.links(procs))
                 + f'<section class="see"><h2>{e(X["when_h"])}</h2>{bp.ul(X["when"])}<p>{e(X["urgent"])}</p></section>'
-                + sec(X["visit_h"], bp.ul(X["visit"]))
+                + sec(X["visit_h"], bp.ul(X["visit"]) + f'<p><a href="{bp.pre(lang)}your-first-visit/">{e(__import__("info_pages").LINKS[lang][0])} →</a></p>')
                 + bp.faq_html(lang, X["faqs"]))
         graph = [dict(physician(), **{"@type": ["Physician", "MedicalClinic"]})]
     else:
         tl = lambda items: '<ul class="lp-tl">' + "".join(f"<li><b>{e(y)}</b><span>{e(v)}</span></li>" for y, v in items) + "</ul>"
-        body = (f'<div class="lp-head"><img src="/dr-lochab.jpg" alt="{e(X["h1"])}" width="160" height="200"><div><p class="lp-role">{e(X["role"])}</p></div></div>'
+        body = (f'<div class="lp-head"><img src="/dr-lochab.jpg" alt="{e(X["h1"])}" width="160" height="200"><div><p class="lp-role">{e(X["role"])}</p>'
+                + '<ul class="lp-sess">' + "".join(f"<li>{e(p_)} · <b>{e(h_)}</b></li>" for p_, h_ in clinics.schedule(lang)) + "</ul></div></div>"
                 f'<p class="lead">{e(X["lead"])}</p>'
                 + sec(X["q_h"], f'<p class="lp-qsum">{e(X["q_sum"])}</p><div class="lp-q">' + "".join(
                       f'<div class="lp-qc"><span class="lp-qy">{e(y)}</span><b>{e(d)}</b><span class="lp-qp">{e(pl)}</span>' + (f'<p>{e(c)}</p>' if c else "") + "</div>"
