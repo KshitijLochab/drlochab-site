@@ -55,6 +55,7 @@ AKA = {
  "low-haemoglobin-iron-deficiency-gut": ["khoon ki kami ka karan", "hemoglobin kam hone ke karan", "iron ki kami ke lakshan", "khoon ki kami me endoscopy"],
  "nausea-and-vomiting": ["ji machlana", "ulti jaisa lagna", "ji michlane ka karan", "subah ulti jaisa lagna"],
  "vitamin-b12-deficiency-gut-causes": ["b12 ki kami ke lakshan", "vitamin b12 kam hone ka karan", "b12 ki kami se kya hota hai", "hath pair me jhunjhuni b12"],
+ "hbsag-positive-hepatitis-b-what-next": ["hbsag positive means in hindi", "hbsag reactive kya hota hai", "hepatitis b positive ho to kya kare", "hepatitis b family me kaise failta hai"],
  "pain-in-left-side-of-abdomen": ["pet me baye taraf dard", "pet ke left side me dard", "left side pet dard ka karan", "baayi pasli ke niche dard"],
  "loss-of-appetite": ["bhook na lagna", "bhukh kam lagne ka karan", "khana khane ka man na karna"],
  "burping-and-hiccups": ["baar baar dakar aana", "hichki kaise roke"],

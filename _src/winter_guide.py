@@ -164,10 +164,11 @@ HI = dict(
 # Seasonal banners, Nov 2026 to Oct 2027 (EN, HI in the same order). kind defaults to "guides"; "answers" links an answer page.
 # Each starts about two weeks before the season. Ramzan and Holi guides are not written yet: add them here once they exist (see seasonal_calendar.md).
 SEASONS = [
- (dict(slug="winter-wedding-season-guide", start="2026-11-12T00:00:00+05:30", until="2026-12-22T00:00:00+05:30",
+ # 19 Dec 2026: wedding banner ends 19 Dec instead of 22 Dec (Kharmas from 16 Dec, no weddings); party banner starts the same day
+ (dict(slug="winter-wedding-season-guide", start="2026-11-12T00:00:00+05:30", until="2026-12-19T00:00:00+05:30",
        text="Wedding season: enjoy the feasts without acidity, constipation or a liver scare", btn="Read the guide"),
   dict(text="शादियों का मौसम: बिना एसिडिटी, कब्ज़ या लिवर की परेशानी के दावतों का मज़ा", btn="गाइड पढ़ें")),
- (dict(slug="how-much-alcohol-is-safe-for-liver", kind="answers", start="2026-12-22T00:00:00+05:30", until="2027-01-02T00:00:00+05:30",
+ (dict(slug="how-much-alcohol-is-safe-for-liver", kind="answers", start="2026-12-19T00:00:00+05:30", until="2027-01-02T00:00:00+05:30",
        text="Party season: how much alcohol is safe for your liver?", btn="Read more"),
   dict(text="पार्टी का मौसम: लिवर के लिए कितनी शराब सुरक्षित है?", btn="और पढ़ें")),
  (dict(slug="winter-wedding-season-guide", start="2027-01-02T00:00:00+05:30", until="2027-02-01T00:00:00+05:30",
