@@ -1197,7 +1197,7 @@ EXTRA.update({
   faqs=[["Can hepatitis B be cured?",
          "Adults who catch it recently usually clear it on their own within six months. Chronic hepatitis B is controlled very well by tablets, which lower the risk of cirrhosis and liver cancer, but they rarely remove the virus completely, so most people take them long term. Research on a cure is ongoing."],
         ["My HBsAg is positive but my SGPT is normal. Do I need treatment?",
-         "Often not straight away, but a normal SGPT does not rule out scarring. Your doctor will also look at the viral load, a FibroScan and your family history. Because the infection can become active later, regular check-ups matter even when you feel well."],
+         "Possibly. A normal SGPT does not rule out scarring, and some people need treatment even when it is normal. Your doctor will also look at the viral load, a FibroScan, your family history, and whether you have diabetes or fatty liver. Because the infection can become active later, regular check-ups matter even when you feel well."],
         ["Can I get married, and can my partner be protected?",
          "Yes. Your partner should be tested and, if not immune, get the full vaccine course, with a blood test afterwards to confirm protection. Use condoms until then. Babies of mothers with hepatitis B are protected by the vaccine and immunoglobulin at birth."],
         ["Can I work, cook for my family or send my child to school?",

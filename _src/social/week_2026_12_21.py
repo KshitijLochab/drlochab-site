@@ -195,7 +195,7 @@ WA_EN = f"""Has someone in your family had a positive hepatitis B (HBsAg) report
 
 One positive report is a reason to test the whole family: husband or wife, children, parents, brothers and sisters. The usual tests are HBsAg and anti-HBs. Anyone who is not protected should get the full hepatitis B vaccine course.
 
-Hepatitis B does not spread through food, sharing plates and glasses, or a hug, so there is no need to eat separately. A positive report does not always mean liver damage, and many people never need medicines, but everyone needs a few more tests and regular check-ups.
+Hepatitis B does not spread through food, sharing plates and glasses, or a hug, so there is no need to eat separately. A positive report does not always mean liver damage, and not everyone needs medicines straight away, but everyone needs a few more tests and regular check-ups.
 
 What the report means, which tests come next, who needs treatment and how to protect the family:
 👉 https://{HBV}/
@@ -210,7 +210,7 @@ WA_HI = f"""क्या परिवार में किसी की हे
 
 एक पॉज़िटिव रिपोर्ट पूरे परिवार की जाँच की वजह है: पति या पत्नी, बच्चे, माता-पिता, भाई-बहन। आमतौर पर HBsAg और anti-HBs की जाँच होती है। जो सुरक्षित नहीं हैं, उन्हें हेपेटाइटिस B टीके का पूरा कोर्स लगवाना चाहिए।
 
-हेपेटाइटिस B खाने, थाली-गिलास साझा करने या गले मिलने से नहीं फैलता, इसलिए अलग खाने की ज़रूरत नहीं है। पॉज़िटिव रिपोर्ट का मतलब हमेशा लिवर ख़राब होना नहीं है, और बहुत से लोगों को कभी दवा नहीं चाहिए, लेकिन हर किसी को कुछ और जाँचें और नियमित चेक-अप चाहिए।
+हेपेटाइटिस B खाने, थाली-गिलास साझा करने या गले मिलने से नहीं फैलता, इसलिए अलग खाने की ज़रूरत नहीं है। पॉज़िटिव रिपोर्ट का मतलब हमेशा लिवर ख़राब होना नहीं है, और हर किसी को तुरंत दवा नहीं चाहिए, लेकिन हर किसी को कुछ और जाँचें और नियमित चेक-अप चाहिए।
 
 रिपोर्ट का मतलब, आगे की जाँचें, किसे इलाज चाहिए और परिवार को कैसे बचाएँ:
 👉 https://{HBV_HI}/
