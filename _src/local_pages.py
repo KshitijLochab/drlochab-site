@@ -2,7 +2,7 @@
 Built by build_pages.build(). Facts here must match the rest of the site (no POEM/ESD; patients aged 12+; Arcura hours)."""
 import json
 
-UPD = ("2026-10-18", "18 October 2026", "18 अक्टूबर 2026")
+UPD = ("2026-12-22", "22 December 2026", "22 दिसंबर 2026")
 GBP = "https://share.google/9ZndZsg6NHVxeQfYl"
 ARCURA = "https://arcuracare.com/dr-kshitij-lochab/"
 APOLLO_PROFILE = "https://www.apollohospitals.com/doctors/gastroenterologist/gurugram/dr-kshitij-lochab"   # 26 Nov 2026: his doctor profile on the Apollo Hospitals website
@@ -75,7 +75,7 @@ EN = dict(
      ("2026", "Advanced Fellowship in EUS and ERCP", "Under Dr Malay Sharma",
       "Dedicated training in endoscopic ultrasound and ERCP, used for bile duct, pancreas and gallbladder problems, and for many conditions that once needed surgery.")],
   x_h="Experience",
-  x=[("2026", "Associate Consultant, Gastroenterology, Medanta – The Medicity, Gurugram"),
+  x=[("Earlier", "Associate Consultant, Gastroenterology, Medanta – The Medicity, Gurugram"),
      ("Now", "Consultant Gastroenterologist, Arcura Clinic, Sector 51, Gurugram"),
      ("Now", "Consultant Gastroenterologist, Apollo Clinic, Sector 52, Gurugram"),
      ("Now", "Associate Consultant, Gastroenterology & Therapeutic Endoscopy, Apollo Hospitals, Golf Course Road, Gurugram")],
@@ -136,7 +136,7 @@ HI = dict(
      ("2026", "EUS और ERCP में एडवांस्ड फ़ेलोशिप", "डॉ. मलय शर्मा के मार्गदर्शन में",
       "एंडोस्कोपिक अल्ट्रासाउंड और ERCP की विशेष ट्रेनिंग, जो पित्त की नली, पैंक्रियास और पित्ताशय की समस्याओं में, और कई ऐसी बीमारियों में काम आती है जिनमें पहले ऑपरेशन करना पड़ता था।")],
   x_h="अनुभव",
-  x=[("2026", "एसोसिएट कंसल्टेंट, गैस्ट्रोएंटेरोलॉजी, मेदांता – द मेडिसिटी, गुरुग्राम"),
+  x=[("पहले", "एसोसिएट कंसल्टेंट, गैस्ट्रोएंटेरोलॉजी, मेदांता – द मेडिसिटी, गुरुग्राम"),
      ("अभी", "कंसल्टेंट गैस्ट्रोएंटेरोलॉजिस्ट, आर्क्योरा क्लिनिक, सेक्टर 51, गुरुग्राम"),
      ("अभी", "कंसल्टेंट गैस्ट्रोएंटेरोलॉजिस्ट, अपोलो क्लिनिक, सेक्टर 52, गुरुग्राम"),
      ("अभी", "एसोसिएट कंसल्टेंट, गैस्ट्रोएंटेरोलॉजी और थेराप्यूटिक एंडोस्कोपी, अपोलो हॉस्पिटल्स, गोल्फ़ कोर्स रोड, गुरुग्राम")],
@@ -163,6 +163,7 @@ CSS = """
 .lp-qp{color:var(--accent);font-weight:600;font-size:.95rem}.lp-qc p{margin:4px 0 0;font-size:.92rem;color:var(--muted);line-height:1.5}
 .lp-hours{display:grid;grid-template-columns:auto 1fr;gap:8px 20px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 20px;margin:8px 0 14px;max-width:460px}
 .lp-hours dt{font-weight:700}.lp-hours dd{margin:0}
+@media (max-width:560px){.lp-hours{grid-template-columns:1fr;gap:2px}}
 .lp-act{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}
 .lp-tl{list-style:none;padding:0;margin:0}
 .lp-tl li{display:grid;grid-template-columns:64px 1fr;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
@@ -222,7 +223,7 @@ def render(lang, bp, kind, conds, procs):
                 + sec(X["reg_h"], f"<p>{e(X['reg'])}</p>") + sec(X["lang_h"], f"<p>{e(X['langs'])}</p>")
                 + sec(ONLINE[lang][0], '<div class="links">' + "".join(f'<a href="{u}" target="_blank" rel="noopener">{e(n)} <span aria-hidden="true">→</span></a>' for u, n in zip((APOLLO_PROFILE, PRACTO, APOLLO247, INSTAGRAM, LINKEDIN, ARCURA, GBP), (ONLINE[lang][5], ONLINE[lang][6], ONLINE[lang][7]) + ONLINE[lang][1:5])) + "</div>")
                 + bp.faq_html(lang, X["faqs"]))
-        graph = [{"@type": "ProfilePage", "url": bp.SITE + path, "name": X["title"], "inLanguage": lang, "dateCreated": UPD[0] + "T09:00:00+05:30", "dateModified": UPD[0] + "T09:00:00+05:30", "mainEntity": {"@id": "https://drlochab.com/#person"}},
+        graph = [{"@type": "ProfilePage", "url": bp.SITE + path, "name": X["title"], "inLanguage": lang, "dateCreated": "2026-10-18" + "T09:00:00+05:30", "dateModified": UPD[0] + "T09:00:00+05:30", "mainEntity": {"@id": "https://drlochab.com/#person"}},
                  dict(bp.person(lang), description=X["title"]), physician(full=True)]   # 12 Nov 2026: the profile is about the person
     ld = {"@context": "https://schema.org", "@graph": graph + [
         {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": t["home"], "item": bp.SITE + bp.pre(lang)},

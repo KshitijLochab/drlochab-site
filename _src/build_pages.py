@@ -212,6 +212,11 @@ def fit_desc(desc):
         tail = "।" if hi else "."
     return head_ + tail
 
+def og_image(lang, path_en):
+    """The page's own link-preview picture (made by social/og_images.py), or the shared one if it has none yet."""
+    name = (path_en.strip("/").replace("/", "-") or "home") + f"-{lang}.jpg"
+    return f"{SITE}/assets/og/{name}" if os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)), "og", name)) else f"{SITE}/og-image.jpg"
+
 def head(lang, title, desc, path_en, path_hi, ld):
     title, desc = fit_title(lang, title), fit_desc(desc)
     canon = SITE + (path_en if lang == "en" else path_hi)
@@ -235,7 +240,9 @@ def head(lang, title, desc, path_en, path_hi, ld):
 <meta property="og:url" content="{canon}">
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}">
-<meta property="og:image" content="{SITE}/og-image.jpg">
+<meta property="og:image" content="{og_image(lang, path_en)}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/assets/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -359,6 +366,8 @@ def add_doc_strip(path, text):
         j = text.index("</div>", i) + 6
     return text[:j] + doc_strip(lang) + text[j:]
 
+# 22 Dec 2026: medical pages without a review date carry AI_NOTE_PENDING instead (swapped in medical_review.apply)
+AI_NOTE_PENDING = {'en': 'Prepared with AI assistance.', 'hi': 'AI की सहायता से तैयार।'}
 AI_NOTE = {'en': 'Prepared with AI assistance and reviewed by Dr. Kshitij Lochab.', 'hi': 'AI की सहायता से तैयार और डॉ. क्षितिज लोचब द्वारा समीक्षित।'}
 
 from info_pages import LINKS as INFO_LINKS
@@ -430,12 +439,12 @@ AUTHOR = {
  "en": dict(h="About the author", role="Consultant Gastroenterologist and Therapeutic Endoscopist, Gurugram",
             cred=["DrNB Gastroenterology, Medanta – The Medicity (All-India Gold Medal)", "Advanced Fellowship in EUS and ERCP",
                   "Associate Consultant, Apollo Hospitals, Golf Course Road", "Haryana Medical Council Reg. No. HN\u201123524"],
-            p="Dr. Lochab sees adults and teenagers (12 and above) at Arcura Clinic, Sector 51, Apollo Clinic, Sector 52, and Apollo Hospitals, Golf Course Road, Gurugram, in English and Hindi. Every page on this site is prepared with AI assistance and reviewed by him.",
+            p="Dr. Lochab sees adults and teenagers (12 and above) at Arcura Clinic, Sector 51, Apollo Clinic, Sector 52, and Apollo Hospitals, Golf Course Road, Gurugram, in English and Hindi. Pages are prepared with AI assistance. A page he has medically reviewed shows the review date under its title.",
             more="More about Dr. Lochab", alt="Dr. Kshitij Lochab"),
  "hi": dict(h="लेखक के बारे में", role="कंसल्टेंट गैस्ट्रोएंटेरोलॉजिस्ट और थेराप्यूटिक एंडोस्कोपिस्ट, गुरुग्राम",
             cred=["DrNB गैस्ट्रोएंटेरोलॉजी, मेदांता – द मेडिसिटी (ऑल-इंडिया गोल्ड मेडल)", "EUS और ERCP में एडवांस्ड फ़ेलोशिप",
                   "एसोसिएट कंसल्टेंट, अपोलो हॉस्पिटल्स, गोल्फ़ कोर्स रोड", "हरियाणा मेडिकल काउंसिल रजि. नं. HN\u201123524"],
-            p="डॉ. लोचब आर्क्योरा क्लिनिक, सेक्टर 51, अपोलो क्लिनिक, सेक्टर 52, और अपोलो हॉस्पिटल्स, गोल्फ़ कोर्स रोड, गुरुग्राम में वयस्कों और 12 साल से बड़े बच्चों को हिंदी और अंग्रेज़ी में देखते हैं। इस साइट का हर पेज AI की सहायता से तैयार होता है और वे ख़ुद उसकी समीक्षा करते हैं।",
+            p="डॉ. लोचब आर्क्योरा क्लिनिक, सेक्टर 51, अपोलो क्लिनिक, सेक्टर 52, और अपोलो हॉस्पिटल्स, गोल्फ़ कोर्स रोड, गुरुग्राम में वयस्कों और 12 साल से बड़े बच्चों को हिंदी और अंग्रेज़ी में देखते हैं। पेज AI की सहायता से तैयार होते हैं। जिस पेज की उन्होंने मेडिकल समीक्षा की है, उस पर शीर्षक के नीचे समीक्षा की तारीख़ लिखी होती है।",
             more="डॉ. लोचब के बारे में और जानें", alt="डॉ. क्षितिज लोचब"),
 }
 
@@ -467,7 +476,7 @@ def answer_links(lang, S, ans):
 # 15 Nov 2026: festival guides lead only around their festival. A guide is "in season" from 3 weeks before its banner starts
 # until the banner ends (seo_en.SEASONAL). In season: first on the home page and in the condition-page callouts. Out of season:
 # festival guides move to the end of the home page list and drop out of the callouts; their pages stay live for next year.
-FESTIVAL_GUIDES = {"diwali-food-guide", "navratri-fasting-guide"}
+FESTIVAL_GUIDES = {"diwali-food-guide", "navratri-fasting-guide", "ramzan-fasting-guide"}
 
 def guide_order(now=None):
     """Indices into seo_en.SPECIAL: guides in season first, then the year-round guides, then festival guides out of season."""

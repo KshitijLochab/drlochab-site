@@ -641,6 +641,14 @@ footer .wrap{display:grid;gap:10px}
  .hc{padding:12px 14px}.hc span{display:none}
  .fod-art{width:56px;height:56px}.fod-art svg{width:38px;height:38px}
 }
+/* 22 Dec 2026: phones show the first few items of long lists and a short version of the IBS tip and food of the day; one tap shows the rest */
+.fold-btn{display:none}
+@media (max-width:760px){
+ .fold-btn{display:inline-flex;justify-self:start;align-items:center;min-height:44px;padding:8px 18px;border-radius:999px;border:1.5px solid var(--accent);background:none;color:var(--accent);font:600 .95rem var(--body);cursor:pointer}
+ .hcs.fold>.hc:nth-of-type(n+6),.hqs.fold>.hq:nth-of-type(n+4),.ibs.fold .ibs-body>p,.ibs.fold .ibs-body>.try,.ibs.fold .ibs-body>.btn,.ibs.fold .ibs-track,.fod.fold dl,.fod.fold .fod-foot{display:none}
+ .hero .portrait{display:none}
+ .about-id>svg,.about-id>div,#daily>.wrap>.sec-head .lede,#myths .sec-head .lede{display:none}
+}
 </style>
 <noscript><style>#reasonBox{display:none}</style></noscript>
 
@@ -683,9 +691,9 @@ footer .wrap{display:grid;gap:10px}
     <div class="wrap">
       <div class="hero-text">
         <div class="idstrip"><img src="/dr-lochab-thumb.jpg" alt="" width="56" height="56"><div class="id-t"><b>Dr. Kshitij Lochab</b><span>Gold Medal DrNB · EUS &amp; ERCP fellowship</span><span class="id-open" id="openNow">Arcura Clinic, Sector 51, Gurugram</span></div><div class="id-cta"><a class="btn btn-ghost" href="tel:+919667104882" data-ev="call-top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.2 15.2 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" fill="currentColor"/></svg>Call</a><a class="btn btn-solid" id="waStrip" href="https://wa.me/919667104882" target="_blank" rel="noopener" data-ev="wa-top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z"/></svg>WhatsApp</a></div><a class="id-more" href="#visit">Clinic timings and directions ↓</a></div>
-        <p class="eyebrow">Gastroenterologist · Gurgaon (Gurugram)</p>
-        <h1>Clear answers about your <em>stomach, liver and digestion.</em></h1>
-        <p class="lede">Many gut and liver problems are easy to treat when they are caught early, and many others are harmless once properly checked. This page explains the common ones in plain language, so you know what to watch for and when to see a specialist.</p>
+        <p class="eyebrow">Sector 51 · Sector 52 · Golf Course Road</p>
+        <h1>Gastroenterologist in Gurgaon <em>for stomach, liver and digestion.</em></h1>
+        <p class="lede">Dr. Kshitij Lochab treats acidity, fatty liver, jaundice, IBS and other gut and liver problems, and performs endoscopy, EUS and ERCP. Find clear answers here, and know when to see a specialist.</p>
         <div class="hero-cta">
           <a class="btn btn-solid" id="waHero" href="https://wa.me/919667104882" target="_blank" rel="noopener" data-ev="wa-hero">WhatsApp to book</a>
           <a class="btn btn-ghost hero-call" href="tel:+919667104882" data-ev="call-hero">Call +91 96671 04882</a>
@@ -726,6 +734,119 @@ footer .wrap{display:grid;gap:10px}
       </aside>
     </div>
   </div>
+
+  <section id="about" class="alt">
+    <div class="wrap about">
+      <div class="about-id">
+        <svg aria-hidden="true"><use href="#mark"/></svg>
+        <h2>Dr. Kshitij Lochab<span>Consultant Gastroenterologist &amp; Therapeutic Endoscopist</span></h2>
+        <p class="lede">I treat diseases of the food pipe, stomach, intestines, liver, gallbladder and pancreas. My special training is in advanced endoscopy, which lets many problems that once needed surgery be treated through a scope instead. I take time to explain your condition and your options, so that every decision is one we make together.</p>
+        <div>
+          <p class="eyebrow" style="color:var(--muted)">Areas of care</p>
+          <div class="focus">
+            <span>Fatty liver &amp; hepatitis</span><span>Cirrhosis &amp; GI bleeding</span><span>Bile duct &amp; pancreas</span><span>Acidity &amp; ulcers</span><span>IBS &amp; IBD</span><span>Colon polyps &amp; screening</span><span>Swallowing problems</span><span>Gut &amp; liver care in pregnancy</span>
+          </div>
+        </div>
+      </div>
+      <ul class="cv">
+        <li><span class="k">Current role</span><span>Associate Consultant, Gastroenterology &amp; Therapeutic Endoscopy, Apollo Hospitals, Golf Course Road, Gurugram</span></li>
+        <li><span class="k">Training</span><span>DrNB Gastroenterology, Medanta – The Medicity, Gurugram (Institute of Digestive &amp; Hepatobiliary Sciences)</span></li>
+        <li><span class="k gold">Award</span><span>All-India Gold Medal, DrNB Gastroenterology</span></li>
+        <li><span class="k">Fellowship</span><span>Advanced Fellowship in Endoscopic Ultrasound (EUS) &amp; ERCP</span></li>
+        <li><span class="k">Experience</span><span>Formerly Associate Consultant, Medanta – The Medicity</span></li>
+        <li><span class="k">Registration</span><span>Haryana Medical Council, Reg. No. HN-23524</span></li>
+        <li><span class="k">Research</span><span>Work on variceal bleeding, EUS-guided procedures and complex oesophageal strictures, presented at the World Congress of Gastroenterology 2026</span></li>
+      </ul>
+      <!--ABOUT_LINK-->
+    </div>
+  </section>
+
+  <section id="symptoms">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Symptom guide</p>
+        <h2>What is my body telling me?</h2>
+        <p class="lede">Tap a symptom to see what commonly causes it and how soon you should see a doctor. This is a guide to help you decide, not a diagnosis.</p>
+      </div>
+      <div class="sym-grid">
+        <div>
+          <div class="sym-list" id="symList" role="group" aria-label="Symptoms"><!--SYM_FB--></div>
+          <div class="legend">
+            <span><i style="background:var(--accent)"></i>Routine visit</span>
+            <span><i style="background:var(--warm)"></i>Within a few days</span>
+            <span><i style="background:var(--urgent)"></i>Today</span>
+          </div>
+        </div>
+        <div class="result" id="symResult" aria-live="polite"><!--SYMRES_FB--></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="conditions" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Conditions explained</p>
+        <h2>Explore your digestive system</h2>
+        <p class="lede">Choose a part of the body to see its common problems, the questions patients ask, and the tests that help.</p>
+      </div>
+      <!--HUB-->
+    </div>
+  </section>
+
+  <section id="procedures">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Tests &amp; procedures</p>
+        <h2>What to expect from an endoscopy</h2>
+        <p class="lede">Most procedures use a thin, flexible tube with a camera. There are no cuts, and most people go home the same day. Tap any one to see how it works.</p>
+      </div>
+      <div class="ptiles" id="procGrid"><!--PROC_FB--></div>
+      <!--PREP_LINKS-->
+    </div>
+  </section>
+
+  <section id="visit">
+    <div class="wrap">
+      <div class="visit">
+        <div class="visit-col">
+          <p class="eyebrow">Visit the clinic</p>
+          <h2>Book a consultation</h2>
+          <p>Bring any previous reports, scans and a list of the medicines you take. If you have had an endoscopy before, bring that report too.</p>
+          <div class="phone">
+            <span class="phone-lbl">Appointments &amp; video consultations</span>
+            <a class="phone-num" id="phoneNum" href="tel:+919667104882" aria-label="Call +91 96671 04882"><span class="phone-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.2 15.2 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" fill="currentColor"/></svg></span>+91 96671 04882</a>
+            <span class="phone-lbl">Call or WhatsApp</span>
+          </div>
+          <div class="reason" id="reasonBox">
+            <p class="reason-lbl">What is the visit about? <span>Optional</span></p>
+            <div class="reason-chips" id="reasonChips"></div>
+            <p class="reason-lbl">When suits you? <span>Optional</span></p>
+            <div class="reason-chips" id="whenChips"></div>
+          </div>
+          <div class="hero-cta">
+            <a class="btn btn-solid" id="waBook" href="https://wa.me/919667104882" target="_blank" rel="noopener" data-ev="wa-visit">Message on WhatsApp</a>
+            <button class="btn btn-ghost" id="copyPhone" type="button">Copy number</button>
+          </div>
+          <p>Can't travel? Video consultations are available for follow-ups and for reviewing reports.</p>
+        </div>
+        <div class="visit-col">
+          <div class="clinic1">
+          <address id="addr"><strong>Arcura Clinic</strong><br>M2K Corporate Park &amp; Shopping Plaza<br>14, Mayfield Garden, Sector 51<br>Gurugram, Haryana 122003</address>
+          <!--HOURS-->
+          <p><a style="color:var(--warm-on-ink)" href="https://arcuracare.com/dr-kshitij-lochab/" target="_blank" rel="noopener">My profile on the Arcura Clinic website →</a></p>
+          <div class="hero-cta">
+            <a class="btn btn-solid" href="https://share.google/9ZndZsg6NHVxeQfYl" target="_blank" rel="noopener">Directions to Arcura</a>
+            <button class="btn btn-ghost" id="copyAddr" type="button">Copy address</button>
+          </div>
+          <p class="copied" id="copied" aria-live="polite"></p>
+          <p><a href="https://share.google/9ZndZsg6NHVxeQfYl" target="_blank" rel="noopener" style="color:var(--warm-on-ink)">Google Business Profile</a>: directions, photos and reviews.</p>
+          </div>
+          <!--CLINIC2-->
+          <!--CLINIC3-->
+        </div>
+      </div>
+    </div>
+  </section>
 
   <section id="daily" class="daily">
     <div class="wrap">
@@ -786,79 +907,7 @@ footer .wrap{display:grid;gap:10px}
     </div>
   </section>
 
-  <section id="symptoms" class="alt">
-    <div class="wrap">
-      <div class="sec-head">
-        <p class="eyebrow">Symptom guide</p>
-        <h2>What is my body telling me?</h2>
-        <p class="lede">Tap a symptom to see what commonly causes it and how soon you should see a doctor. This is a guide to help you decide, not a diagnosis.</p>
-      </div>
-      <div class="sym-grid">
-        <div>
-          <div class="sym-list" id="symList" role="group" aria-label="Symptoms"><!--SYM_FB--></div>
-          <div class="legend">
-            <span><i style="background:var(--accent)"></i>Routine visit</span>
-            <span><i style="background:var(--warm)"></i>Within a few days</span>
-            <span><i style="background:var(--urgent)"></i>Today</span>
-          </div>
-        </div>
-        <div class="result" id="symResult" aria-live="polite"><!--SYMRES_FB--></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="conditions">
-    <div class="wrap">
-      <div class="sec-head">
-        <p class="eyebrow">Conditions explained</p>
-        <h2>Explore your digestive system</h2>
-        <p class="lede">Choose a part of the body to see its common problems, the questions patients ask, and the tests that help.</p>
-      </div>
-      <!--HUB-->
-    </div>
-  </section>
-
-  <section id="procedures" class="alt">
-    <div class="wrap">
-      <div class="sec-head">
-        <p class="eyebrow">Tests &amp; procedures</p>
-        <h2>What to expect from an endoscopy</h2>
-        <p class="lede">Most procedures use a thin, flexible tube with a camera. There are no cuts, and most people go home the same day. Tap any one to see how it works.</p>
-      </div>
-      <div class="ptiles" id="procGrid"><!--PROC_FB--></div>
-      <!--PREP_LINKS-->
-    </div>
-  </section>
-
-
   <!--GUIDES_SECTION-->
-
-
-  <section id="about" class="alt">
-    <div class="wrap about">
-      <div class="about-id">
-        <svg aria-hidden="true"><use href="#mark"/></svg>
-        <h2>Dr. Kshitij Lochab<span>Consultant Gastroenterologist &amp; Therapeutic Endoscopist</span></h2>
-        <p class="lede">I treat diseases of the food pipe, stomach, intestines, liver, gallbladder and pancreas. My special training is in advanced endoscopy, which lets many problems that once needed surgery be treated through a scope instead. I take time to explain your condition and your options, so that every decision is one we make together.</p>
-        <div>
-          <p class="eyebrow" style="color:var(--muted)">Areas of care</p>
-          <div class="focus">
-            <span>Fatty liver &amp; hepatitis</span><span>Cirrhosis &amp; GI bleeding</span><span>Bile duct &amp; pancreas</span><span>Acidity &amp; ulcers</span><span>IBS &amp; IBD</span><span>Colon polyps &amp; screening</span><span>Swallowing problems</span><span>Gut &amp; liver care in pregnancy</span>
-          </div>
-        </div>
-      </div>
-      <ul class="cv">
-        <li><span class="k">Current role</span><span>Associate Consultant, Gastroenterology &amp; Therapeutic Endoscopy, Apollo Hospitals, Golf Course Road, Gurugram</span></li>
-        <li><span class="k">Training</span><span>DrNB Gastroenterology, Medanta – The Medicity, Gurugram (Institute of Digestive &amp; Hepatobiliary Sciences)</span></li>
-        <li><span class="k gold">Award</span><span>All-India Gold Medal, DrNB Gastroenterology</span></li>
-        <li><span class="k">Fellowship</span><span>Advanced Fellowship in Endoscopic Ultrasound (EUS) &amp; ERCP</span></li>
-        <li><span class="k">Experience</span><span>Formerly Associate Consultant, Medanta – The Medicity</span></li>
-        <li><span class="k">Registration</span><span>Haryana Medical Council, Reg. No. HN-23524</span></li>
-        <li><span class="k">Research</span><span>Work on variceal bleeding, EUS-guided procedures and complex oesophageal strictures, presented at the World Congress of Gastroenterology 2026</span></li>
-      </ul>
-      <!--ABOUT_LINK-->
-    </div>
-  </section>
 
   <section id="faq">
     <div class="wrap">
@@ -873,49 +922,6 @@ footer .wrap{display:grid;gap:10px}
         <details><summary>Are video consultations available?</summary><p>Yes. They work well for follow-ups, reviewing reports and diet advice. A first visit for new symptoms is better in person, so that you can be examined.</p></details>
         <details><summary>Is endoscopy safe?</summary><p>Endoscopy is a routine and very safe procedure. Serious complications are uncommon. The benefits and risks for your situation are explained before any procedure, and you can ask any question you have.</p></details>
         <details><summary>Where are endoscopy and other procedures done?</summary><p>Procedures are done in a fully equipped hospital endoscopy unit with monitoring and anaesthesia support. The details are shared at your consultation.</p></details>
-      </div>
-    </div>
-  </section>
-
-  <section id="visit">
-    <div class="wrap">
-      <div class="visit">
-        <div class="visit-col">
-          <p class="eyebrow">Visit the clinic</p>
-          <h2>Book a consultation</h2>
-          <p>Bring any previous reports, scans and a list of the medicines you take. If you have had an endoscopy before, bring that report too.</p>
-          <div class="phone">
-            <span class="phone-lbl">Appointments &amp; video consultations</span>
-            <a class="phone-num" id="phoneNum" href="tel:+919667104882" aria-label="Call +91 96671 04882"><span class="phone-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.2 15.2 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" fill="currentColor"/></svg></span>+91 96671 04882</a>
-            <span class="phone-lbl">Call or WhatsApp</span>
-          </div>
-          <div class="reason" id="reasonBox">
-            <p class="reason-lbl">What is the visit about? <span>Optional</span></p>
-            <div class="reason-chips" id="reasonChips"></div>
-            <p class="reason-lbl">When suits you? <span>Optional</span></p>
-            <div class="reason-chips" id="whenChips"></div>
-          </div>
-          <div class="hero-cta">
-            <a class="btn btn-solid" id="waBook" href="https://wa.me/919667104882" target="_blank" rel="noopener" data-ev="wa-visit">Message on WhatsApp</a>
-            <button class="btn btn-ghost" id="copyPhone" type="button">Copy number</button>
-          </div>
-          <p>Can't travel? Video consultations are available for follow-ups and for reviewing reports.</p>
-        </div>
-        <div class="visit-col">
-          <div class="clinic1">
-          <address id="addr"><strong>Arcura Clinic</strong><br>M2K Corporate Park &amp; Shopping Plaza<br>14, Mayfield Garden, Sector 51<br>Gurugram, Haryana 122003</address>
-          <!--HOURS-->
-          <p><a style="color:var(--warm-on-ink)" href="https://arcuracare.com/dr-kshitij-lochab/" target="_blank" rel="noopener">My profile on the Arcura Clinic website →</a></p>
-          <div class="hero-cta">
-            <a class="btn btn-solid" href="https://share.google/9ZndZsg6NHVxeQfYl" target="_blank" rel="noopener">Directions to Arcura</a>
-            <button class="btn btn-ghost" id="copyAddr" type="button">Copy address</button>
-          </div>
-          <p class="copied" id="copied" aria-live="polite"></p>
-          <p><a href="https://share.google/9ZndZsg6NHVxeQfYl" target="_blank" rel="noopener" style="color:var(--warm-on-ink)">Google Business Profile</a>: directions, photos and reviews.</p>
-          </div>
-          <!--CLINIC2-->
-          <!--CLINIC3-->
-        </div>
       </div>
     </div>
   </section>
@@ -1095,7 +1101,7 @@ const PROCS=[
  {il:"gastro",n:"Upper GI endoscopy",a:"Gastroscopy",w:"A thin camera passed through the mouth to look at the food pipe, stomach and first part of the intestine. Small painless biopsies can be taken.",d:[["Preparation","Nothing to eat for 6 to 8 hours"],["Time","About 10 to 15 minutes"],["Comfort","Throat spray, or light sedation if you prefer"],["After","Home the same day"]]},
  {il:"colono",n:"Colonoscopy",a:"Large bowel",w:"A camera passed through the back passage to examine the large bowel. Polyps found during the test are removed at the same time.",d:[["Preparation","Light diet and a bowel-cleansing drink the day before"],["Time","About 20 to 45 minutes"],["Comfort","Usually done under sedation"],["After","Home the same day; do not drive that day"]]},
  {il:"eus",n:"Endoscopic ultrasound",a:"EUS",w:"An ultrasound probe on the tip of the scope gives close images of the pancreas, bile duct and nearby glands from inside the body. It can take needle samples and drain fluid collections.",d:[["Preparation","Nothing to eat for 6 to 8 hours"],["Time","About 20 to 60 minutes"],["Comfort","Done under sedation"],["Used for","Pancreas cysts and lumps, bile duct problems, staging of growths"]]},
- {il:"ercp",n:"ERCP",a:"Bile & pancreatic ducts",w:"A scope with X-ray guidance reaches the opening of the bile and pancreatic ducts to remove stones and place stents through blockages, without any cuts.",d:[["Preparation","Fasting and blood tests beforehand"],["Time","About 30 to 60 minutes"],["Comfort","Done under deep sedation or anaesthesia"],["After","Often a short hospital stay"]]},
+ {il:"ercp",n:"ERCP",a:"Bile & pancreatic ducts",w:"A scope with X-ray guidance reaches the opening of the bile and pancreatic ducts to remove stones and place stents through blockages, without any cuts.",d:[["Preparation","Fasting and blood tests beforehand"],["Time","About 30 to 90 minutes"],["Comfort","Done under deep sedation or anaesthesia"],["After","Often a short hospital stay"]]},
  {il:"evl",n:"Variceal banding",a:"EVL",w:"In liver disease, veins in the food pipe can swell and bleed. Small rubber bands placed through the scope shrink them and prevent or stop bleeding.",d:[["Preparation","Nothing to eat for 6 to 8 hours"],["Time","About 15 to 20 minutes"],["Comfort","Done under sedation"],["After","Soft diet for a day or two; repeat sessions may be needed"]]},
  {il:"emr",n:"Polyp removal & EMR",a:"Endoscopic resection",w:"Polyps and some early flat growths are lifted and removed through the scope, often avoiding surgery altogether.",d:[["Preparation","As for endoscopy or colonoscopy"],["Time","Depends on size and number"],["Comfort","Done under sedation"],["After","Results of the removed tissue in about a week"]]},
  {il:"stop",n:"Bleeding control",a:"Haemostasis",w:"Bleeding from an ulcer or a damaged blood vessel is stopped through the scope with tiny clips, injections or heat, usually without surgery.",d:[["Preparation","Done urgently when needed, after fluids or blood to stabilise"],["Time","About 20 to 45 minutes"],["Comfort","Done under sedation"],["After","A short hospital stay for observation"]]},
@@ -1454,6 +1460,20 @@ const ficon=f=>`<svg viewBox="0 0 64 64" aria-hidden="true">${(FICON[f.ic]||FICO
   let moved=false; const stop=()=>{moved=true;}; ["wheel","touchmove","keydown"].forEach(ev=>addEventListener(ev,stop,{once:true,passive:true}));
   const fix=()=>{if(!moved)t.scrollIntoView({behavior:"instant",block:"start"});};
   addEventListener("load",()=>{fix();setTimeout(fix,600);setTimeout(fix,1500);});
+})();
+
+/* phones: fold long lists, the IBS tip and food of the day (CSS .fold); the button shows the rest */
+(function(){
+  const hi=document.documentElement.lang==="hi";
+  const add=(box,label,where)=>{box.classList.add("fold");const b=document.createElement("button");b.type="button";b.className="fold-btn";b.textContent=label;
+    b.addEventListener("click",()=>{box.classList.remove("fold");b.remove();});(where||box).appendChild(b);return b;};
+  document.querySelectorAll(".hub-panel .hcs").forEach(x=>{const n=x.querySelectorAll(".hc").length;if(n>6)add(x,hi?`सभी ${n} समस्याएँ देखें`:`See all ${n} problems`);});
+  document.querySelectorAll(".hub-panel .hqs").forEach(x=>{const n=x.querySelectorAll(".hq").length;if(n>4)add(x,hi?`सभी ${n} सवाल देखें`:`See all ${n} questions`);});
+  const ibs=document.querySelector(".ibs"),food=document.getElementById("food");
+  if(ibs)add(ibs,hi?"सलाह पढ़ें":"Read the tip");
+  if(food){const b=add(food,hi?"क्यों और कैसे खाएँ":"Why and how to eat it",food.lastElementChild);
+    if(location.hash==="#food")b.click();
+    const t=document.getElementById("fodTeaser");if(t)t.addEventListener("click",()=>b.click());}
 })();
 
 /* tracker highlight: card is in the HTML; only returning users get different wording */

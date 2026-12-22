@@ -73,7 +73,7 @@ def head(p, extra_links=""):
 <meta property="og:url" content="{p['url']}">
 <meta property="og:title" content="{p['title']}">
 <meta property="og:description" content="{p['og']}">
-<meta property="og:image" content="https://drlochab.com/og-image.jpg">
+<meta property="og:image" content="https://drlochab.com/{"assets/og/home-" + p["lang"] + ".jpg" if os.path.exists("og/home-" + p["lang"] + ".jpg") else "og-image.jpg"}">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{json.dumps({"@context": "https://schema.org", "@graph": [dict(local_pages.physician(full=True), url=p["url"], logo="https://drlochab.com/logo-mark.png")]}, ensure_ascii=False)}</script>
 {extra_links}"""
@@ -131,7 +131,10 @@ def home_fallbacks(lang, s):
              ibs_more=("IBS की और सलाह" if hi else "More IBS tips"),
              fb=("थाली मीटर इस्तेमाल करने के लिए अपने ब्राउज़र में JavaScript चालू करें।" if hi else "Turn on JavaScript in your browser to use the Thali meter."))
     def latest(fn):
-        items = [t for t in json.load(open(fn, encoding="utf-8")) if t["date"] <= today]
+        # 22 Dec 2026: read the live file at the repository root (the _src copies are only a fallback and go stale)
+        live = {"tips.json": "../tips.json", "ibs.json": "../ibs.json", "myths.json": "../myths.json",
+                "tips-hi.json": "../hi/tips.json", "ibs-hi.json": "../hi/ibs.json", "myths-hi.json": "../hi/myths.json"}[fn]
+        items = [t for t in json.load(open(live if os.path.exists(live) else fn, encoding="utf-8")) if t["date"] <= today]
         return max(items, key=lambda t: t["date"]) if items else None
     def tip_html(t):
         return (f'<span class="cat">{esc(t["cat"])}</span><h3>{esc(t["title"])}</h3><p>{esc(t["body"])}</p>'
@@ -227,7 +230,7 @@ def link_lists(lang):
             "<!--HOURS-->": ('<dl class="hours">' + "".join(f"<dt>{d}</dt><dd>{h}</dd>" for d, h in clinics.ARCURA[lang]["dl"]) + '</dl>')
                             + f'<p><a style="color:var(--warm-on-ink)" href="{pre}gastroenterologist-in-gurgaon/">{local_pages.EN["more_local"] if lang == "en" else local_pages.HI["more_local"]} →</a></p>',
             "<!--ABOUT_LINK-->": f'<a class="about-more" href="{pre}about-dr-kshitij-lochab/">{local_pages.EN["more_about"] if lang == "en" else local_pages.HI["more_about"]} →</a>',
-            "<!--FOOT_LINKS-->": f'<p class="foot-links"><a href="{pre}about-dr-kshitij-lochab/">{build_pages.FOOT_LINKS[lang][0]}</a> · <a href="{pre}gastroenterologist-in-gurgaon/">{build_pages.FOOT_LINKS[lang][1]}</a> · <a href="{pre}tools/gut-tracker/">{build_pages.FOOT_LINKS[lang][2]}</a> · <a href="{pre}diet-charts/">{build_pages.L[lang]['dietnav']}</a></p>' + build_pages.social_html(lang),
+            "<!--FOOT_LINKS-->": f'<p class="foot-links"><a href="{pre}about-dr-kshitij-lochab/">{build_pages.FOOT_LINKS[lang][0]}</a> · <a href="{pre}gastroenterologist-in-gurgaon/">{build_pages.FOOT_LINKS[lang][1]}</a> · <a href="{pre}your-first-visit/">{build_pages.INFO_LINKS[lang][0]}</a> · <a href="{pre}for-doctors/">{build_pages.INFO_LINKS[lang][1]}</a> · <a href="{pre}tools/gut-tracker/">{build_pages.FOOT_LINKS[lang][2]}</a> · <a href="{pre}diet-charts/">{build_pages.L[lang]['dietnav']}</a></p>' + build_pages.social_html(lang),
             "<!--TRACKER-->": ('<a class="ibs-track" href="tools/gut-tracker/">' + ("Track your symptoms privately →" if lang == "en" else "अपने लक्षण निजी रूप से ट्रैक करें →") + '</a>'),
             "<!--TRK_CARD-->": trk_card(lang),
             "<!--AI_NOTE-->": f'<p class="ai-note">{build_pages.AI_NOTE[lang]}</p>',
@@ -302,6 +305,8 @@ og.paste(lock, (60, (630 - lock.height) // 2 - 20), lock)
 photo = Image.open("dr-lochab.jpg").convert("RGB")
 og.paste(photo.resize((504, 630), Image.LANCZOS), (1200 - 504, 0))
 og.save(f"{OUT}/og-image.jpg", quality=85)
+if os.path.isdir("og"):   # 22 Dec 2026: one link-preview picture per page (social/og_images.py)
+    shutil.copytree("og", f"{OUT}/assets/og", dirs_exist_ok=True, ignore=shutil.ignore_patterns("*.html"))
 
 open(f"{OUT}/CNAME", "w").write("drlochab.com\n")
 # 12 Nov 2026: AI search and answer crawlers are named explicitly (all allowed, as is everything else), so the site

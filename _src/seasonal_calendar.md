@@ -10,8 +10,8 @@ outside those dates on its own, so no rebuild is needed when a banner switches.
 | Diwali 2026 (8 Nov) | 21 Oct – 12 Nov 2026 | guides/diwali-food-guide | live |
 | Wedding season | 12 Nov – 19 Dec 2026 (Kharmas from 16 Dec) | guides/winter-wedding-season-guide | written 18 Oct 2026 |
 | Christmas and New Year parties | 19 Dec 2026 – 2 Jan 2027 | answers/how-much-alcohol-is-safe-for-liver | scheduled |
-| Winter, Lohri (13 Jan), Sankranti (15 Jan) | 2 Jan – 1 Feb 2027 | guides/winter-wedding-season-guide | scheduled |
-| Ramzan (about 9 Feb – 10 Mar 2027) | from about 26 Jan 2027 | guide not written yet | **write by 10 Jan 2027**: roza without acidity, sehri and iftar plates, diabetes and fasting, when to break the fast |
+| Winter, Lohri (14 Jan), Sankranti (15 Jan) | 2 Jan – 26 Jan 2027 | guides/winter-wedding-season-guide | scheduled |
+| Ramzan (about 9 Feb – 10 Mar 2027) | 26 Jan – 12 Mar 2027 | guides/ramzan-fasting-guide | written 22 Dec 2026 (undated, can be reused) |
 | Holi (22 Mar 2027) | from about 8 Mar 2027 | guide not written yet | **write by 20 Feb 2027**: bhang and the liver, gujiya and fried snacks, food safety, colours swallowed by children |
 | Chaitra Navratri (about 7 – 15 Apr 2027) | 24 Mar – 16 Apr 2027 | guides/navratri-fasting-guide | scheduled (guide is undated, reused) |
 | Summer | 16 Apr – 1 Jul 2027 | answers/hepatitis-a-and-e | scheduled (a full summer guide on water, heat, typhoid and street food would be better; write by 1 Apr 2027) |

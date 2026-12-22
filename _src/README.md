@@ -197,3 +197,11 @@ Audit of all 219 pages (script errors, failed requests, overflow at 320/360/1280
 - Search titles rewritten for pages with impressions but no clicks (jaundice diet, burping and hiccups, pancreatitis and gallstone diet charts).
 - Reviewed 15 Dec 2026 (his confirmation): GLP-1, low haemoglobin and left side pain answer pages (`medical_review.REVIEW_LOG`).
 - Google Business Profile (Arcura): website button now https://drlochab.com/gastroenterologist-in-gurgaon/?utm_source=google&utm_medium=organic&utm_campaign=gbp-arcura (GoatCounter shows it as campaign gbp-arcura); appointment link is the Practo profile (15 Dec).
+
+### 22 Dec 2026: home page order, preview pictures, Ramzan guide
+- Home page order is now: hero, urgent signs, About, symptoms, conditions, procedures, booking, Gut Health Daily, myths, guides, FAQ. The heading starts "Gastroenterologist in Gurgaon". On phones long lists, the IBS tip and food of the day are folded (`.fold`, `.fold-btn` in `lochab-gastro.html`; one tap opens them), and the second portrait card is hidden. Phone length: English 18.4 → 15.9 screens, Hindi 16.6 → 14.3.
+- Link-preview pictures: `social/og_images.py` makes one per page and language in `_src/og/` (copied to /assets/og/). **After adding a page: build, run `python3 _src/social/og_images.py`, then publish.** A page without one uses the shared og-image.jpg. Use `--all` after changing titles.
+- The tip, IBS tip and myth built into the home page HTML come from the live files at the repository root, not the old `_src` copies.
+- Review wording: a medical page without a review date says only "Prepared with AI assistance." in the footer (`build_pages.AI_NOTE_PENDING`, swapped in `medical_review.apply`). Adding its date to `REVIEW_LOG` brings back the reviewed wording.
+- One time per test on every page: upper GI endoscopy 10 to 15 minutes, ERCP 30 to 90 minutes (to be confirmed by Dr. Lochab).
+- `ramzan_guide.py`: guide with its sources in the docstring; banner 26 Jan to 12 Mar 2027.
