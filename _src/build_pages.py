@@ -36,6 +36,9 @@ ANSWER_SEE = {
  "blood-in-stool-always-piles": ("low-haemoglobin-iron-deficiency-gut", "Low haemoglobin too? When the gut is the cause", "हीमोग्लोबिन भी कम है? जब वजह पेट या आँत में हो"),
  "low-haemoglobin-iron-deficiency-gut": ("vitamin-b12-deficiency-gut-causes", "Low vitamin B12: the other common deficiency", "विटामिन B12 की कमी: दूसरी आम कमी"),
  "vitamin-b12-deficiency-gut-causes": ("low-haemoglobin-iron-deficiency-gut", "Low iron too? When the gut is the cause", "आयरन भी कम है? जब वजह पेट या आँत में हो"),
+ # 19 Dec 2026: hepatitis B report page and its neighbours
+ "hbsag-positive-hepatitis-b-what-next": ("liver-cancer-screening", "Who needs a liver cancer check every six months", "किसे हर छह महीने लिवर कैंसर की जाँच चाहिए"),
+ "hepatitis-a-and-e": ("hbsag-positive-hepatitis-b-what-next", "Hepatitis B report positive? What the family should do", "हेपेटाइटिस B रिपोर्ट पॉज़िटिव? परिवार क्या करे"),
 }
 WA_CHANNEL = ""
 # 12 Nov 2026: privacy-friendly visit counter (GoatCounter), asked for by Dr. Lochab so he can tell "nobody visits" from
@@ -310,7 +313,7 @@ PHONE_SVG = ('<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.
 # 12 Nov 2026: short labels for the phone buttons (Call next to WhatsApp everywhere, at Dr. Lochab's request)
 PIN_SVG = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
            '<path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>')
-TAP = {"en": dict(call="Call", call_aria="Call the clinic", wa="WhatsApp", book="Book", book_aria="Book a visit on WhatsApp", clinics="Clinics", clinics_aria="Clinic timings and directions",
+TAP = {"en": dict(call="Call", call_aria="Call the clinic", wa="WhatsApp", book="Book", book_aria="Book a visit on WhatsApp", clinics="Clinics", clinics_aria="Clinics: timings and directions",
                   where="Gastroenterologist · Gurugram: Sector 51, Sector 52, Golf Course Road", strip="Book a consultation"),
        "hi": dict(call="कॉल करें", call_aria="क्लिनिक को कॉल करें", wa="WhatsApp", book="अपॉइंटमेंट", book_aria="WhatsApp पर अपॉइंटमेंट लें", clinics="क्लिनिक", clinics_aria="क्लिनिक का समय और रास्ता",
                   where="गैस्ट्रोएंटेरोलॉजिस्ट · गुरुग्राम: सेक्टर 51, सेक्टर 52, गोल्फ़ कोर्स रोड", strip="अपॉइंटमेंट लें")}

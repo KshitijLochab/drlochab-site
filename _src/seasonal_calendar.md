@@ -8,8 +8,8 @@ outside those dates on its own, so no rebuild is needed when a banner switches.
 |---|---|---|---|
 | Navratri 2026 | until 21 Oct 2026 | guides/navratri-fasting-guide | live |
 | Diwali 2026 (8 Nov) | 21 Oct – 12 Nov 2026 | guides/diwali-food-guide | live |
-| Wedding season | 12 Nov – 22 Dec 2026 | guides/winter-wedding-season-guide | written 18 Oct 2026 |
-| Christmas and New Year parties | 22 Dec 2026 – 2 Jan 2027 | answers/how-much-alcohol-is-safe-for-liver | scheduled |
+| Wedding season | 12 Nov – 19 Dec 2026 (Kharmas from 16 Dec) | guides/winter-wedding-season-guide | written 18 Oct 2026 |
+| Christmas and New Year parties | 19 Dec 2026 – 2 Jan 2027 | answers/how-much-alcohol-is-safe-for-liver | scheduled |
 | Winter, Lohri (13 Jan), Sankranti (15 Jan) | 2 Jan – 1 Feb 2027 | guides/winter-wedding-season-guide | scheduled |
 | Ramzan (about 9 Feb – 10 Mar 2027) | from about 26 Jan 2027 | guide not written yet | **write by 10 Jan 2027**: roza without acidity, sehri and iftar plates, diabetes and fasting, when to break the fast |
 | Holi (22 Mar 2027) | from about 8 Mar 2027 | guide not written yet | **write by 20 Feb 2027**: bhang and the liver, gujiya and fried snacks, food safety, colours swallowed by children |

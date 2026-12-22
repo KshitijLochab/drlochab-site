@@ -138,7 +138,7 @@ PAIRS = [
   '<p><a href="https://share.google/9ZndZsg6NHVxeQfYl" target="_blank" rel="noopener" style="color:var(--warm-on-ink)">Google बिज़नेस प्रोफ़ाइल</a>: रास्ता, फ़ोटो और रिव्यू।</p>'),
  ('aria-label="Book a visit on WhatsApp"', 'aria-label="WhatsApp पर अपॉइंटमेंट लें"'),
  ('<nav class="fabs at-top" id="fabs" aria-label="Quick actions">', '<nav class="fabs at-top" id="fabs" aria-label="तुरंत करें">'),
- ('</svg>\n  <span>WhatsApp</span>\n</a><a class="fab fab-clinics" href="#visit" aria-label="Clinic timings and directions" data-ev="clinics-float">', '</svg>\n  <span>WhatsApp</span>\n</a><a class="fab fab-clinics" href="#visit" aria-label="क्लिनिक का समय और रास्ता" data-ev="clinics-float">'),
+ ('</svg>\n  <span>WhatsApp</span>\n</a><a class="fab fab-clinics" href="#visit" aria-label="Clinics: timings and directions" data-ev="clinics-float">', '</svg>\n  <span>WhatsApp</span>\n</a><a class="fab fab-clinics" href="#visit" aria-label="क्लिनिक का समय और रास्ता" data-ev="clinics-float">'),
  ('<span>Clinics</span></a></nav>', '<span>क्लिनिक</span></a></nav>'),
  ('</svg><span>Call</span></a><a class="fab fab-wa" id="waFab"', '</svg><span>कॉल करें</span></a><a class="fab fab-wa" id="waFab"'),
  ('<span>Associate Consultant, Apollo Hospitals</span>', '<span>एसोसिएट कंसल्टेंट, अपोलो हॉस्पिटल्स</span>'),
