@@ -600,4 +600,7 @@ SEASONAL = [dict(SEASONAL), _dw.SEASON_HI]
 # Winter and wedding season guide (18 Oct 2026), same position as in seo_en.py.
 import winter_guide as _wg
 SPECIAL.insert(1, _wg.HI)
+# Ramzan guide (22 Dec 2026)
+import ramzan_guide as _rg
+SPECIAL.insert(2, _rg.HI)
 SEASONAL = SEASONAL + _wg.SEASON_HI

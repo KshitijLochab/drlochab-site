@@ -162,7 +162,7 @@ HI = dict(
 )
 
 # Seasonal banners, Nov 2026 to Oct 2027 (EN, HI in the same order). kind defaults to "guides"; "answers" links an answer page.
-# Each starts about two weeks before the season. Ramzan and Holi guides are not written yet: add them here once they exist (see seasonal_calendar.md).
+# Each starts about two weeks before the season. The Holi guide is not written yet: add it here once it exists (see seasonal_calendar.md).
 SEASONS = [
  # 19 Dec 2026: wedding banner ends 19 Dec instead of 22 Dec (Kharmas from 16 Dec, no weddings); party banner starts the same day
  (dict(slug="winter-wedding-season-guide", start="2026-11-12T00:00:00+05:30", until="2026-12-19T00:00:00+05:30",
@@ -171,9 +171,12 @@ SEASONS = [
  (dict(slug="how-much-alcohol-is-safe-for-liver", kind="answers", start="2026-12-19T00:00:00+05:30", until="2027-01-02T00:00:00+05:30",
        text="Party season: how much alcohol is safe for your liver?", btn="Read more"),
   dict(text="पार्टी का मौसम: लिवर के लिए कितनी शराब सुरक्षित है?", btn="और पढ़ें")),
- (dict(slug="winter-wedding-season-guide", start="2027-01-02T00:00:00+05:30", until="2027-02-01T00:00:00+05:30",
+ (dict(slug="winter-wedding-season-guide", start="2027-01-02T00:00:00+05:30", until="2027-01-26T00:00:00+05:30",
        text="Winter, Lohri and Sankranti: beat constipation and keep your liver happy", btn="Read the guide"),
   dict(text="सर्दी, लोहड़ी और संक्रांति: कब्ज़ से बचें और लिवर का ख़याल रखें", btn="गाइड पढ़ें")),
+ (dict(slug="ramzan-fasting-guide", start="2027-01-26T00:00:00+05:30", until="2027-03-12T00:00:00+05:30",
+       text="Ramzan: how to keep roza without acidity, and who should ask a doctor first", btn="Read the guide"),
+  dict(text="रमज़ान: बिना एसिडिटी के रोज़ा कैसे रखें, और किसे पहले डॉक्टर से पूछना चाहिए", btn="गाइड पढ़ें")),
  (dict(slug="navratri-fasting-guide", start="2027-03-24T00:00:00+05:30", until="2027-04-16T00:00:00+05:30",
        text="Chaitra Navratri 2027: how to fast without acidity, with a simple vrat day plan", btn="Read the guide"),
   dict(text="चैत्र नवरात्रि 2027: बिना एसिडिटी के व्रत कैसे रखें, व्रत के दिन के आसान प्लान के साथ", btn="गाइड पढ़ें")),

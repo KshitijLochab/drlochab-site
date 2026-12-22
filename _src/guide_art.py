@@ -201,3 +201,27 @@ def winter(alt):
             '</svg>')
 
 ART["winter-wedding-season-guide"] = winter
+
+
+def ramzan(alt):
+    """An iftar table under a crescent moon (viewBox 0 0 400 300): dates on a plate, a glass of water, lentil soup, cut fruit and a lantern."""
+    stars = "".join(f'<path d="M{x} {y-6} l1.8 4.2 4.2 1.8 -4.2 1.8 -1.8 4.2 -1.8 -4.2 -4.2 -1.8 4.2 -1.8z" fill="#F3C66B"/>' for x, y in [(110, 62), (150, 38), (262, 46), (300, 84), (84, 104)])
+    dates = "".join(f'<g transform="translate({x} {y}) rotate({r})"><ellipse rx="17" ry="10" fill="#6B3418" stroke="#4A220E" stroke-width="2"/><path d="M-9 -3 q8 -5 17 0" stroke="#A8643A" stroke-width="2.4" fill="none" stroke-linecap="round"/></g>'
+                    for x, y, r in [(168, 212, -14), (200, 206, 10), (186, 226, 4), (218, 222, -18)])
+    return (f'<svg viewBox="0 0 400 300" role="img" aria-label="{alt}" xmlns="http://www.w3.org/2000/svg">'
+            '<circle cx="200" cy="150" r="140" fill="#1B3A5C"/>' + stars +
+            '<path d="M214 40 A44 44 0 1 0 246 112 A36 36 0 1 1 214 40 Z" fill="#F7D98A"/>'
+            '<path d="M75 214 H325 A140 140 0 0 1 75 214 Z" fill="#C9851F"/><path d="M58 208 H342 V220 H58 Z" fill="#E0A544"/>'
+            # lantern
+            '<g transform="translate(108 128)"><path d="M0 -30 V-14" stroke="#F3C66B" stroke-width="3"/><path d="M-16 0 Q0 -26 16 0 Z" fill="#E0A544"/><path d="M-18 0 H18 L14 50 H-14 Z" fill="#FFE9A8" stroke="#E0A544" stroke-width="4" stroke-linejoin="round"/><path d="M0 2 V48" stroke="#E0A544" stroke-width="3"/><path d="M-20 52 H20 V60 H-20 Z" fill="#E0A544"/></g>'
+            # plate of dates
+            '<ellipse cx="193" cy="226" rx="56" ry="20" fill="#FFFFFF" stroke="#C8D0D2" stroke-width="3"/>' + dates +
+            # water
+            '<path d="M262 150 H300 L294 216 H268 Z" fill="#EAF6FB" stroke="#9CC6D8" stroke-width="3" stroke-linejoin="round"/><path d="M265 172 H297 L293 212 H269 Z" fill="#8FCBE3"/>'
+            # soup
+            '<path d="M88 222 Q92 252 122 252 Q152 252 154 222 Z" fill="#0D7466"/><ellipse cx="121" cy="222" rx="33" ry="10" fill="#E7B54A"/><path d="M108 220 q6 -5 12 0 t12 0" stroke="#4E7A2E" stroke-width="3" fill="none" stroke-linecap="round"/>'
+            # melon slices
+            '<path d="M252 236 A28 28 0 0 0 308 236 Z" fill="#E2574C" stroke="#4E7A2E" stroke-width="5" stroke-linejoin="round"/><g fill="#3A1712"><circle cx="270" cy="244" r="2"/><circle cx="281" cy="249" r="2"/><circle cx="292" cy="244" r="2"/></g>'
+            '</svg>')
+
+ART["ramzan-fasting-guide"] = ramzan

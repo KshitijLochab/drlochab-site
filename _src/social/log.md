@@ -1,6 +1,10 @@
 # Content log
 Newest first. Add every new post here so topics are not repeated.
 
+## 22 Dec 2026 (site, full review at Dr. Lochab's request)
+- Site: new guide ramzan-fasting-guide (EN + HI; no reviewed-by line until he reviews it), banner from 26 Jan 2027. Home page reordered and shortened, new main heading, a link-preview picture for every page, clinic timings readable on phones, one time per test, honest review wording, home page tip kept current, "Your first visit" and "For doctors" in the home footer.
+- Hepatitis B page and broadcast corrected before publishing: who needs treatment now follows the WHO 2024 criteria.
+
 ## Week of 21 Dec 2026 (Christmas Fri 25 Dec; party week to New Year; Kharmas, no weddings; winter)
 Generator: social/week_2026_12_21.py (output in _src/out/week-2026-12-21/). WhatsApp only (Instagram and Google come from the Buffer tasks). No AI visibility check this run (December's was on 5 Dec).
 - WhatsApp Status (EN), Mon 21 Dec: One report. Test the whole family (hepatitis B). 3D clay world: clay family of five (grandmother, parents, two children) on a round clay rug, each with a teal shield and tick, a test tube beside them; 3 steps (test everyone: HBsAg + anti-HBs; not protected: full vaccine course; live normally: same plate, same glass, hugs). Links to answers/hbsag-positive-hepatitis-b-what-next. Coral, sky, butter, mint and lilac on peach.

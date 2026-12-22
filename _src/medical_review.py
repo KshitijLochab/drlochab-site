@@ -64,6 +64,8 @@ CHANGED = {"/answers/burping-and-hiccups/": "2026-10-31", "/diet-charts/pancreat
            # 5 Dec 2026: "Where can I get ... in Gurugram?" now says he performs it himself at Apollo Hospitals, Golf Course Road; booking link on four pages
            **{f"/procedures/{s_}/": "2026-12-05" for s_ in ("upper-gi-endoscopy", "colonoscopy", "endoscopic-ultrasound-eus", "ercp",
                                                             "polyp-removal-emr", "peg-feeding-tube", "dilatation-stenting")}}
+# 22 Dec 2026: one time for each test across its page (ERCP 30 to 90 minutes, upper GI endoscopy 10 to 15 minutes)
+CHANGED.update({p_: "2026-12-22" for p_ in ("/procedures/ercp/", "/procedures/upper-gi-endoscopy/", "/guides/endoscopy-preparation/", "/gastroenterologist-in-gurgaon/")})
 DEEP_DATE = "2026-10-31"
 
 # key: (authors, title, journal, year, doi)
@@ -207,6 +209,8 @@ def apply(path, text):
         # Not reviewed yet (a page newer than REVIEW_ALL): no review claim in the structured data either.
         text = re.sub(r'"lastReviewed": "[^"]*", ', "", text)
         text = re.sub(r'"reviewedBy": \{[^{}]*(\{[^{}]*\}[^{}]*)*\}, ', "", text)
+        import build_pages
+        text = text.replace(build_pages.AI_NOTE[lang], build_pages.AI_NOTE_PENDING[lang])
     return text
 
 DEEP_T = {
