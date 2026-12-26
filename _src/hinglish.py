@@ -54,6 +54,7 @@ AKA = {
  "glp-1-medicines-who-should-take-them": ["semaglutide injection kis liye hai", "tirzepatide uses in hindi", "motapa kam karne ka injection", "wajan kam karne wala injection ke side effect"],
  "low-haemoglobin-iron-deficiency-gut": ["khoon ki kami ka karan", "hemoglobin kam hone ke karan", "iron ki kami ke lakshan", "khoon ki kami me endoscopy"],
  "nausea-and-vomiting": ["ji machlana", "ulti jaisa lagna", "ji michlane ka karan", "subah ulti jaisa lagna"],
+ "mouth-ulcers-stomach-problem": ["muh me chale kyu hote hai", "munh ke chhale pet ki garmi", "baar baar muh me chale", "muh ke chhale ka ilaj"],
  "vitamin-b12-deficiency-gut-causes": ["b12 ki kami ke lakshan", "vitamin b12 kam hone ka karan", "b12 ki kami se kya hota hai", "hath pair me jhunjhuni b12"],
  "hbsag-positive-hepatitis-b-what-next": ["hbsag positive means in hindi", "hbsag reactive kya hota hai", "hepatitis b positive ho to kya kare", "hepatitis b family me kaise failta hai"],
  "pain-in-left-side-of-abdomen": ["pet me baye taraf dard", "pet ke left side me dard", "left side pet dard ka karan", "baayi pasli ke niche dard"],

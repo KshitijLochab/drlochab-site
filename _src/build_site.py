@@ -345,6 +345,9 @@ open(f"{OUT}/sitemap.xml", "w").write('<?xml version="1.0" encoding="UTF-8"?>\n'
 import llms_txt
 open(f"{OUT}/llms.txt", "w", encoding="utf-8").write(llms_txt.render(OUT, pairs))
 # Keep "→" on the same line as the word before it, everywhere.
+import datetime as _dt
+_y = (_dt.datetime.now(_dt.timezone.utc) + _dt.timedelta(hours=5, minutes=30)).year   # India time
+COPY_YEARS = "2026" if _y <= 2026 else f"2026–{_y}"
 for d, _, fs in os.walk(OUT):
     for f in fs:
         if f.endswith(".html"):
@@ -357,6 +360,9 @@ for d, _, fs in os.walk(OUT):
             if f == "index.html" and os.path.relpath(d, OUT) in (".", "hi") and "const GUIDES=[" in h2:
                 i = h2.index("const GUIDES=["); j = h2.index("];", i) + 3
                 h2 = h2[:i] + h2[j:]
+            # 26 Dec 2026: the copyright line follows the build year (first published 2026)
+            if COPY_YEARS != "2026":
+                h2 = h2.replace("© 2026 ", f"© {COPY_YEARS} ")
             if f != "404.html":
                 h2 = build_pages.add_counter(h2, "hi" if os.path.relpath(d, OUT).split(os.sep)[0] == "hi" else "en")   # nothing unless GOATCOUNTER is set
             if h2 != h: open(fp, "w", encoding="utf-8").write(h2)
