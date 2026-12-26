@@ -1,6 +1,14 @@
 # Content log
 Newest first. Add every new post here so topics are not repeated.
 
+## Week of 28 Dec 2026 (New Year's Eve Thu 31 Dec, New Year's Day Fri 1 Jan 2027; Kharmas until 14 Jan; winter)
+Generator: social/week_2026_12_28.py (output in _src/out/week-2026-12-28/). WhatsApp only (Instagram and Google come from the Buffer tasks). No AI visibility check this run (December's was on 5 Dec; January's is due on the first run of January).
+- WhatsApp Status (EN), Mon 28 Dec: Chhale again? It's not 'pet ki garmi'. Cinematic glass 3D: glowing glass lips with a red-hot ulcer, a dotted light path down to a glass gut coil with three gold capsules (Iron, B12, Folate), depth fog on midnight navy; 3-step rule (1–2 weeks: one ulcer heals on its own; keeps coming back: blood test for iron, B12, folate, celiac and Crohn's can start in the mouth; 3 weeks not healed: doctor or dentist, especially with tobacco or gutka); lips or tongue swelling with trouble breathing: 112. Links to answers/mouth-ulcers-stomach-problem. Navy, coral and gold.
+- WhatsApp Status (EN), Wed 30 Dec: Burp, then hiccups? The stomach filled too fast. Clean labelled diagram on a pale grid: side view of the food pipe, stomach with an air bubble, diaphragm dome with jolt marks, burp arrow; labels Burp, Diaphragm, Air bubble, Full stomach; 3 habits (20 min per meal, no fizz or gum, smaller plates and a walk); doctor if hiccups last over 48 hours or with weight loss, vomiting or trouble swallowing. Links to answers/burping-and-hiccups. Teal, coral and sky blue.
+- WhatsApp Status (HI), Fri 1 Jan: नया साल 2027 मुबारक · पेट के लिए 3 छोटे संकल्प. Comic strip, 2x2 grid with a stomach mascot on a yellow halftone page (1 आधी थाली सब्ज़ी, सलाद और फल; 2 खाने के बाद 10 मिनट टहलें; 3 बिना डॉक्टर की सलाह कोई 'लिवर टॉनिक' या सप्लीमेंट नहीं; ✓ 2027 calendar, रोज़ एक टिक). Links to hi/diet-charts/gut-healthy-diet.
+- WhatsApp broadcast (EN + HI), Mon 28 Dec: new answer page, Mouth ulcers (chhale): are they caused by a stomach problem? Ends with the opt-out line.
+- Site: new answer page mouth-ulcers-stomach-problem (EN and HI; no reviewed-by line until Dr. Lochab adds its date to medical_review.REVIEW_LOG), linked from the ulcerative colitis and Crohn's page, the intestines panel of the home hub and (companion link) to the vitamin B12 page; copyright line follows the build year from 2027 ("© 2026–2027").
+
 ## 22 Dec 2026 (site, full review at Dr. Lochab's request)
 - Site: new guide ramzan-fasting-guide (EN + HI; no reviewed-by line until he reviews it), banner from 26 Jan 2027. Home page reordered and shortened, new main heading, a link-preview picture for every page, clinic timings readable on phones, one time per test, honest review wording, home page tip kept current, "Your first visit" and "For doctors" in the home footer.
 - Hepatitis B page and broadcast corrected before publishing: who needs treatment now follows the WHO 2024 criteria.
