@@ -36,6 +36,8 @@ ANSWER_SEE = {
  "blood-in-stool-always-piles": ("low-haemoglobin-iron-deficiency-gut", "Low haemoglobin too? When the gut is the cause", "हीमोग्लोबिन भी कम है? जब वजह पेट या आँत में हो"),
  "low-haemoglobin-iron-deficiency-gut": ("vitamin-b12-deficiency-gut-causes", "Low vitamin B12: the other common deficiency", "विटामिन B12 की कमी: दूसरी आम कमी"),
  "vitamin-b12-deficiency-gut-causes": ("low-haemoglobin-iron-deficiency-gut", "Low iron too? When the gut is the cause", "आयरन भी कम है? जब वजह पेट या आँत में हो"),
+ # 26 Dec 2026: mouth ulcers point to the B12 page (a common cause of ulcers that keep coming back)
+ "mouth-ulcers-stomach-problem": ("vitamin-b12-deficiency-gut-causes", "Low vitamin B12: a common cause of repeated ulcers", "विटामिन B12 की कमी: बार-बार छालों की एक आम वजह"),
  # 19 Dec 2026: hepatitis B report page and its neighbours
  "hbsag-positive-hepatitis-b-what-next": ("liver-cancer-screening", "Who needs a liver cancer check every six months", "किसे हर छह महीने लिवर कैंसर की जाँच चाहिए"),
  "hepatitis-a-and-e": ("hbsag-positive-hepatitis-b-what-next", "Hepatitis B report positive? What the family should do", "हेपेटाइटिस B रिपोर्ट पॉज़िटिव? परिवार क्या करे"),

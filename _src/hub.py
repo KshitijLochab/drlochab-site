@@ -74,10 +74,11 @@ PROBLEMS = {
  "travellers-diarrhoea": ("intestine", "Loose motions while travelling", "Prevention and treatment on trips.", "यात्रा में दस्त", "सफ़र में बचाव और इलाज।"),
  "low-haemoglobin-iron-deficiency-gut": ("intestine", "Low haemoglobin (iron deficiency)", "When the gut is the hidden cause.", "हीमोग्लोबिन कम (आयरन की कमी)", "जब वजह पेट या आँत में छिपी हो।"),
  "vitamin-b12-deficiency-gut-causes": ("stomach", "Low vitamin B12", "Tingling and tiredness; diet, medicines or the stomach.", "विटामिन B12 की कमी", "झनझनाहट और थकान; खाना, दवाएँ या पेट।"),
+ "mouth-ulcers-stomach-problem": ("intestine", "Mouth ulcers (chhale)", "Not from 'stomach heat'; repeated ones need tests.", "मुँह के छाले", "पेट की गर्मी से नहीं; बार-बार हों तो जाँच करवाएँ।"),
 }
 # Other answer pages, shown as question chips under their organ.
 QS = {
- "stomach": ["when-is-acidity-serious", "is-endoscopy-painful", "is-pantoprazole-safe-long-term", "burping-and-hiccups", "weight-loss-injections-and-gut", "glp-1-medicines-who-should-take-them", "loss-of-appetite", "nausea-and-vomiting"],
+ "stomach": ["when-is-acidity-serious", "is-endoscopy-painful", "is-pantoprazole-safe-long-term", "burping-and-hiccups", "weight-loss-injections-and-gut", "glp-1-medicines-who-should-take-them", "loss-of-appetite", "nausea-and-vomiting", "bad-breath-stomach-problem"],
  "liver": ["is-fatty-liver-reversible", "high-sgpt-sgot-liver-function-test", "fatty-liver-grade-on-ultrasound", "fibroscan-test",
            "diet-in-jaundice", "when-is-liver-transplant-needed", "ultrasound-report-terms", "how-much-alcohol-is-safe-for-liver", "hbsag-positive-hepatitis-b-what-next"],
  "gb": ["pain-under-right-ribs"], "pancreas": ["diabetes-and-digestive-system"],
