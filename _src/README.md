@@ -42,6 +42,7 @@ Requirements: Python Playwright with Chromium (`python3 -m playwright install ch
 - `social/week_2026_12_07.py`: week of 7 Dec 2026 (WhatsApp only: left side pain infographic, weight-loss injection split screen, Hindi wedding-buffet flat vector, broadcast).
 - `social/week_2026_12_14.py`: week of 14 Dec 2026 (WhatsApp only: B12 isometric 3D path, Hindi Kharmas winter-sweets thali flat-lay, winter stomach bug photo-led with his portrait, broadcast).
 - `social/week_2026_12_21.py`: week of 21 Dec 2026 (WhatsApp only: hepatitis B family in 3D clay world, winter constipation bold typographic card, Hindi Christmas/New Year party 1-1-1 rule in paper-cut collage, broadcast).
+- `social/week_2026_12_28.py`: week of 28 Dec 2026 (WhatsApp only: mouth ulcers in cinematic glass 3D, burping and hiccups labelled diagram, Hindi New Year resolutions comic strip 2x2, broadcast).
 - `social/log.md`: what has already been made and posted, to avoid repeats.
 
 See `BRAND.md` for colours, type, voice and rules.
